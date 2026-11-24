@@ -351,3 +351,28 @@ CUDA_VISIBLE_DEVICES=2 python -m tests.test_9b_following \
 ```
 
 只使用单条 user 消息，比较原提示词与追加明确去重规则。每个场景共享首轮反馈，保留历史数组；覆盖盐量、油量、温度三个场景，每个场景包含相同观察、几乎相同观察及新一次执行再次犯错的控制，正常共 21 次生成。分别汇总逐字重复和新事件检出，JSON 保存完整输入、响应、结果及汇总。decision 模式保留。
+
+## 使用 CaptainCook 第 4 轮微调权重
+
+先在训练环境运行训练仓库的 `scripts/export_zero_checkpoint.py`，显式选择
+`checkpoints/epoch-4`，得到合并的 `pytorch_model.bin`。再在本项目运行：
+
+```bash
+python scripts/export_finetuned_hf.py \
+  --checkpoint /home/taosha/ego-finetune/outputs/captaincook-20261123-094118/export-epoch-4/pytorch_model.bin \
+  --training-config /home/taosha/ego-finetune/outputs/captaincook-20261123-094118/config.yaml \
+  --base-model /home/taosha/datasets/Hf_model/Qwen3.5-2B \
+  --output-dir /home/taosha/datasets/Hf_model/Qwen3.5-2B-captaincook-epoch4
+```
+
+转换需要训练环境中的 `peft` 和 `omegaconf`，建议在 `ego-train` 环境执行，
+使用 CPU float32 加载并合并 LoRA，然后保存 BF16 标准 HF 模型和 processor。
+脚本严格检查权重键、拒绝覆盖已有输出目录，并记录来源。
+它排除 action head：本项目原有 YES/NO 提示词推理不调用该 head。
+这是同一 turn-based 协议下的语言模型微调前后比较，并非训练仓库的 action-head 推理。
+
+随后沿用原推理和 `evaluate_official.py` 命令，仅将 `--model-path` 改为上述
+输出目录，并使用独立的 `--output-dir`。per-step 和 full-recipe 都支持。
+当前旧推理配置中的 `trained_on_ego_comist: false` 是硬编码基线标记，不能用来
+判断新模型来源；以模型目录的 `finetune_provenance.json` 为准。
+本地仅验证了转换脚本语法和 CLI，真实权重转换及 GPU 推理仍需在服务器验证。
