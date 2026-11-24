@@ -1,0 +1,13 @@
+{
+  "video_id": "GX010075",
+  "pred_texts": [
+    "Instruct: Get a pack of instant noodles and put it in a microwave safe bowl.",
+    "Success: Step complete.",
+    "Instruct: Now let's boil some water in the kettle. Get about 250 ml of water."
+  ],
+  "pred_timestamps": [
+    0.0,
+    10.0,
+    10.0
+  ]
+}

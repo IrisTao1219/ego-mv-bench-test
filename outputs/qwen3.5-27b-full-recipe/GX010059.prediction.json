@@ -17,7 +17,15 @@
     "Success: Step complete.",
     "Instruct: Now stir the tomato and the shallots in the pan together.",
     "Success: Step complete.",
-    "Instruct: Now keep the pan at medium heat for about one minute and let it simmer."
+    "Instruct: Now keep the pan at medium heat for about one minute and let it simmer.",
+    "Success: Step complete.",
+    "Instruct: Now you can turn off the heat.",
+    "Success: Step complete.",
+    "Instruct: Now take a medium sized pot and fill it halfway with water.",
+    "Success: Step complete.",
+    "Instruct: Now put the pot on the stove and turn the heat on to medium.",
+    "Success: Step complete.",
+    "Instruct: Now add about half tablespoon of salt to the water in the pot."
   ],
   "pred_timestamps": [
     0.0,
@@ -36,6 +44,14 @@
     750.0,
     750.0,
     790.0,
-    790.0
+    790.0,
+    1700.0,
+    1700.0,
+    2105.0,
+    2105.0,
+    2110.0,
+    2110.0,
+    2155.0,
+    2155.0
   ]
 }

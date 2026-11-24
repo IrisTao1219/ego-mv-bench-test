@@ -1,0 +1,17 @@
+{
+  "video_id": "GX010066",
+  "pred_texts": [
+    "Instruct: Take two pieces of toast and put them in the toaster. Toast for about three minutes until they are golden brown.",
+    "Success: Step complete.",
+    "Instruct: Now take a microwave-safe mug and crack two eggs into the mug.",
+    "Success: Step complete.",
+    "Instruct: Now add a pinch of salt to the mixture."
+  ],
+  "pred_timestamps": [
+    0.0,
+    185.0,
+    185.0,
+    225.0,
+    225.0
+  ]
+}

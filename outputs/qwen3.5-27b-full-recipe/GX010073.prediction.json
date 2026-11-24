@@ -1,0 +1,33 @@
+{
+  "video_id": "GX010073",
+  "pred_texts": [
+    "Instruct: First get a large pot and fill it halfway with water.",
+    "Success: Step complete.",
+    "Instruct: Now turn on the heat to high.",
+    "Success: Step complete.",
+    "Instruct: Now get two cups of pasta and add it to the pot on the stove.",
+    "Success: Step complete.",
+    "Instruct: Now add one tablespoon of salt.",
+    "Success: Step complete.",
+    "Instruct: Now stir the pasta so that the salt is well mixed.",
+    "Success: Step complete.",
+    "Instruct: Now we have to wait for the pasta to be done. Meanwhile, while the pasta cooks, get another medium-sized pan and put it on the stove.",
+    "Success: Step complete.",
+    "Instruct: Now add two tablespoons of butter to the empty pan on the stove."
+  ],
+  "pred_timestamps": [
+    0.0,
+    45.0,
+    45.0,
+    60.0,
+    60.0,
+    100.0,
+    100.0,
+    135.0,
+    135.0,
+    1435.0,
+    1435.0,
+    1490.0,
+    1490.0
+  ]
+}
