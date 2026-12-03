@@ -202,8 +202,8 @@ def main():
                             'generated_tokens': generated_tokens, 'hit_token_limit': hit_token_limit,
                             'latency_seconds': time.monotonic()-began})+'\n')
                         log.flush()
-                        # On malformed completion, do not silently treat it as false.
-                        if stage == 'completion' and not a.dry_run and (parsed is None or parsed[field]):
+                        # Only confirmed completion skips mistake detection; parse errors stay unknown.
+                        if stage == 'completion' and parsed is not None and parsed[field]:
                             break
                     if event:
                         result['pred_texts'].append(event)
