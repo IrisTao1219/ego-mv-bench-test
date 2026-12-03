@@ -5,10 +5,73 @@ import json
 import math
 import os
 import re
+import threading
+import faulthandler
+import logging
+from contextlib import contextmanager
 
 from prompts import SILENT_MISTAKE_RESPONSE, DEDUP_RULE, COMPLETION_PROMPT, DETAILED_MISTAKE_PROMPT, SIMPLE_MISTAKE_PROMPT
 from pathlib import Path
 import time
+
+LOGGER = logging.getLogger('inference.diagnostics')
+
+
+def setup_diagnostics(output_dir):
+    """Keep flushed progress on stderr and in a separate append-only log."""
+    LOGGER.setLevel(logging.INFO)
+    LOGGER.propagate = False
+    for handler in list(LOGGER.handlers):
+        handler.close()
+        LOGGER.removeHandler(handler)
+    formatter = logging.Formatter('%(asctime)s %(levelname)s %(message)s')
+    for handler in (logging.StreamHandler(), logging.FileHandler(
+            output_dir / 'diagnostics.log', mode='a', encoding='utf-8')):
+        handler.setFormatter(formatter)
+        LOGGER.addHandler(handler)
+
+
+@contextmanager
+def diagnostic_stage(name, **details):
+    """Report blocked stages without changing their timeout or generation policy."""
+    began = time.monotonic()
+    stopped = threading.Event()
+    LOGGER.info('START %s %s', name, details)
+
+    def heartbeat():
+        while not stopped.wait(60):
+            LOGGER.warning('WAIT %s elapsed=%.1fs %s; Python stacks follow',
+                           name, time.monotonic() - began, details)
+            for handler in LOGGER.handlers:
+                try:
+                    faulthandler.dump_traceback(file=handler.stream, all_threads=True)
+                except (OSError, ValueError, AttributeError):
+                    LOGGER.exception('Could not dump Python stacks')
+
+    worker = threading.Thread(target=heartbeat, name='inference-diagnostics', daemon=True)
+    worker.start()
+    try:
+        yield
+    except BaseException:
+        LOGGER.exception('FAIL %s elapsed=%.1fs %s', name, time.monotonic() - began, details)
+        raise
+    else:
+        LOGGER.info('END %s elapsed=%.1fs', name, time.monotonic() - began)
+    finally:
+        stopped.set()
+        worker.join()
+
+
+def input_diagnostics(inputs, torch):
+    shapes = {key: list(value.shape) for key, value in inputs.items()
+              if hasattr(value, 'shape')}
+    memory = {}
+    if getattr(torch, 'cuda', None) is not None and torch.cuda.is_available():
+        for index in range(torch.cuda.device_count()):
+            memory[index] = dict(allocated_mib=round(torch.cuda.memory_allocated(index) / 2**20),
+                                 reserved_mib=round(torch.cuda.memory_reserved(index) / 2**20))
+    LOGGER.info('INPUT shapes=%s cuda_memory=%s', shapes, memory)
+
 
 def save_json(path, value):
     temporary = path.with_suffix(path.suffix + '.tmp')
@@ -283,6 +346,10 @@ def main():
             raise ValueError(f"No instructions: {s['video_id']}")
     import cv2
     a.output_dir.mkdir(parents=True, exist_ok=a.overwrite or a.continue_run)
+    setup_diagnostics(a.output_dir)
+    LOGGER.info('RUN pid=%s model=%s device_map=%s CUDA_VISIBLE_DEVICES=%s max_new_tokens=%s thinking=%s',
+                os.getpid(), a.model_path, a.device_map, os.environ.get('CUDA_VISIBLE_DEVICES'),
+                a.max_new_tokens, a.thinking)
     config = {k: str(v) if isinstance(v, Path) else v for k, v in vars(a).items()}
     config.update(feedback_history_policy='current_step_last_60s_exact_text_dedup_latest',
                   feedback_history_window_seconds=60,
@@ -296,14 +363,17 @@ def main():
     config.update(feedback_prompt_config(a))
     save_json(a.output_dir / 'config.json', config)
     if not a.dry_run:
-        import transformers
-        import torch
-        from transformers import AutoProcessor, AutoModelForImageTextToText
+        with diagnostic_stage('import_model_dependencies'):
+            import transformers
+            import torch
+            from transformers import AutoProcessor, AutoModelForImageTextToText
         # Select the multimodal architecture from config.json, not the directory name.
-        model = AutoModelForImageTextToText.from_pretrained(
-            a.model_path, dtype='auto', device_map=a.device_map,
-            attn_implementation='sdpa', local_files_only=True).eval()
-        processor = AutoProcessor.from_pretrained(a.model_path, local_files_only=True)
+        with diagnostic_stage('load_model', path=a.model_path):
+            model = AutoModelForImageTextToText.from_pretrained(
+                a.model_path, dtype='auto', device_map=a.device_map,
+                attn_implementation='sdpa', local_files_only=True).eval()
+        with diagnostic_stage('load_processor'):
+            processor = AutoProcessor.from_pretrained(a.model_path, local_files_only=True)
         config.update(transformers_version=transformers.__version__, torch_version=torch.__version__,
                       model_class=type(model).__name__, processor_class=type(processor).__name__,
                       model_type=model.config.model_type)
@@ -315,7 +385,8 @@ def main():
 
     for sample in samples:
         video_id = sample['video_id']
-        cap = cv2.VideoCapture(str(a.data_root / 'videos' / f'{video_id}.MP4'))
+        with diagnostic_stage('open_video', video_id=video_id):
+            cap = cv2.VideoCapture(str(a.data_root / 'videos' / f'{video_id}.MP4'))
         try:
             fps, count = cap.get(cv2.CAP_PROP_FPS), int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
             if not cap.isOpened() or not math.isfinite(fps) or fps <= 0 or count <= 0:
@@ -344,23 +415,24 @@ def main():
                         requested = start + turn * a.interval
                         indices = observed_frame_indices(start, requested, fps, count, a.sample_fps, a.max_frames)
                         content, timestamps, logged_content = [], [], []
-                        for index in indices:
-                            cap.set(cv2.CAP_PROP_POS_FRAMES, index)
-                            ok, frame = cap.read()
-                            if not ok:
-                                raise RuntimeError(f'Cannot decode {video_id}, frame {index}')
-                            image = resize_frame(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB), a.max_side)
-                            frame_path = frame_dir / f'{index:09d}.png'
-                            if a.overwrite or a.continue_run or not frame_path.exists():
-                                image.save(frame_path)
-                            logged_content += [
-                                {'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
-                                {'type': 'image', 'image': str(frame_path.relative_to(a.output_dir)),
-                                 'width': image.width, 'height': image.height}]
-                            timestamps.append(index / fps)
-                            content += [{'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
-                                        {'type': 'image', 'image': image}]
-                            event = None
+                        with diagnostic_stage('decode_frames', video_id=video_id, step_id=step_id, timestamp=requested, frames=len(indices)):
+                            for index in indices:
+                                cap.set(cv2.CAP_PROP_POS_FRAMES, index)
+                                ok, frame = cap.read()
+                                if not ok:
+                                    raise RuntimeError(f'Cannot decode {video_id}, frame {index}')
+                                image = resize_frame(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB), a.max_side)
+                                frame_path = frame_dir / f'{index:09d}.png'
+                                if a.overwrite or a.continue_run or not frame_path.exists():
+                                    image.save(frame_path)
+                                logged_content += [
+                                    {'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
+                                    {'type': 'image', 'image': str(frame_path.relative_to(a.output_dir)),
+                                     'width': image.width, 'height': image.height}]
+                                timestamps.append(index / fps)
+                                content += [{'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
+                                            {'type': 'image', 'image': image}]
+                                event = None
                         recent = feedback_context(recent, requested)
                         for stage, field in [('completion', 'completed'), ('mistake', 'mistake')]:
                             prompt = prompt_for(stage, step['instruction'], requested, recent, a.mistake_prompt,
@@ -378,14 +450,18 @@ def main():
                             generated_tokens, hit_token_limit = None, None
                             began = time.monotonic()
                             if not a.dry_run:
-                                inputs = processor.apply_chat_template(
-                                    messages,
-                                    tokenize=True, add_generation_prompt=True, return_dict=True,
-                                    return_tensors='pt', **template_kwargs).to(model.device)
-                                with torch.inference_mode():
-                                    ids = model.generate(**inputs, generation_config=generation,
-                                                         do_sample=False, num_beams=1,
-                                                         **generation_limits(a.max_new_tokens))
+                                with diagnostic_stage('prepare_inputs', video_id=video_id, step_id=step_id, timestamp=requested, stage=stage):
+                                    inputs = processor.apply_chat_template(
+                                        messages,
+                                        tokenize=True, add_generation_prompt=True, return_dict=True,
+                                        return_tensors='pt', **template_kwargs).to(model.device)
+                                input_diagnostics(inputs, torch)
+                                with diagnostic_stage('generate', video_id=video_id, step_id=step_id,
+                                                      timestamp=requested, stage=stage):
+                                    with torch.inference_mode():
+                                        ids = model.generate(**inputs, generation_config=generation,
+                                                             do_sample=False, num_beams=1,
+                                                             **generation_limits(a.max_new_tokens))
                                 output_ids = ids[:, inputs.input_ids.shape[1]:]
                                 generated_tokens = output_ids.shape[1]
                                 eos_ids = generation.eos_token_id
