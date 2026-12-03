@@ -1,0 +1,1171 @@
+2026-12-03 11:20:47,571 INFO RUN pid=485630 model=../data/Qwen3.5-2B-captaincook-epoch4 device_map=cuda:0 CUDA_VISIBLE_DEVICES=2 max_new_tokens=256 thinking=default
+2026-12-03 11:20:47,571 INFO START import_model_dependencies {}
+2026-12-03 11:20:50,644 INFO END import_model_dependencies elapsed=3.1s
+2026-12-03 11:20:50,644 INFO START load_model {'path': '../data/Qwen3.5-2B-captaincook-epoch4'}
+2026-12-03 11:20:52,334 INFO END load_model elapsed=1.7s
+2026-12-03 11:20:52,334 INFO START load_processor {}
+2026-12-03 11:20:53,807 INFO END load_processor elapsed=1.5s
+2026-12-03 11:20:53,808 INFO START open_video {'video_id': 'GX010021'}
+2026-12-03 11:20:53,816 INFO END open_video elapsed=0.0s
+2026-12-03 11:20:53,817 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 9.418, 'frames': 6}
+2026-12-03 11:20:54,512 INFO END decode_frames elapsed=0.7s
+2026-12-03 11:20:54,512 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 9.418, 'stage': 'completion'}
+2026-12-03 11:20:54,596 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:20:54,596 INFO INPUT shapes={'input_ids': [1, 832], 'attention_mask': [1, 832], 'mm_token_type_ids': [1, 832], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4237, 'reserved_mib': 4242}}
+2026-12-03 11:20:54,596 INFO START generate {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 9.418, 'stage': 'completion'}
+2026-12-03 11:20:55,980 INFO END generate elapsed=1.4s
+2026-12-03 11:20:55,981 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 14.418, 'frames': 11}
+2026-12-03 11:20:57,528 INFO END decode_frames elapsed=1.5s
+2026-12-03 11:20:57,529 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 14.418, 'stage': 'completion'}
+2026-12-03 11:20:57,560 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:20:57,561 INFO INPUT shapes={'input_ids': [1, 1447], 'attention_mask': [1, 1447], 'mm_token_type_ids': [1, 1447], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 4434}}
+2026-12-03 11:20:57,561 INFO START generate {'video_id': 'GX010021', 'step_id': 0, 'timestamp': 14.418, 'stage': 'completion'}
+2026-12-03 11:20:58,394 INFO END generate elapsed=0.8s
+2026-12-03 11:20:58,511 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 22.0, 'frames': 6}
+2026-12-03 11:20:59,578 INFO END decode_frames elapsed=1.1s
+2026-12-03 11:20:59,578 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 22.0, 'stage': 'completion'}
+2026-12-03 11:20:59,599 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:20:59,599 INFO INPUT shapes={'input_ids': [1, 832], 'attention_mask': [1, 832], 'mm_token_type_ids': [1, 832], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 4560}}
+2026-12-03 11:20:59,599 INFO START generate {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 22.0, 'stage': 'completion'}
+2026-12-03 11:21:00,233 INFO END generate elapsed=0.6s
+2026-12-03 11:21:00,235 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 27.0, 'frames': 11}
+2026-12-03 11:21:01,043 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:21:01,044 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 27.0, 'stage': 'completion'}
+2026-12-03 11:21:01,072 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:01,072 INFO INPUT shapes={'input_ids': [1, 1447], 'attention_mask': [1, 1447], 'mm_token_type_ids': [1, 1447], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 4560}}
+2026-12-03 11:21:01,072 INFO START generate {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 27.0, 'stage': 'completion'}
+2026-12-03 11:21:02,278 INFO END generate elapsed=1.2s
+2026-12-03 11:21:02,279 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 32.0, 'frames': 16}
+2026-12-03 11:21:03,710 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:21:03,710 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 32.0, 'stage': 'completion'}
+2026-12-03 11:21:03,750 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:03,751 INFO INPUT shapes={'input_ids': [1, 2062], 'attention_mask': [1, 2062], 'mm_token_type_ids': [1, 2062], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 4560}}
+2026-12-03 11:21:03,751 INFO START generate {'video_id': 'GX010021', 'step_id': 1, 'timestamp': 32.0, 'stage': 'completion'}
+2026-12-03 11:21:05,251 INFO END generate elapsed=1.5s
+2026-12-03 11:21:05,252 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 41.658, 'frames': 6}
+2026-12-03 11:21:05,897 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:21:05,897 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 41.658, 'stage': 'completion'}
+2026-12-03 11:21:05,918 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:05,918 INFO INPUT shapes={'input_ids': [1, 834], 'attention_mask': [1, 834], 'mm_token_type_ids': [1, 834], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 4700}}
+2026-12-03 11:21:05,918 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 41.658, 'stage': 'completion'}
+2026-12-03 11:21:07,197 INFO END generate elapsed=1.3s
+2026-12-03 11:21:07,198 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 46.658, 'frames': 11}
+2026-12-03 11:21:08,149 INFO END decode_frames elapsed=1.0s
+2026-12-03 11:21:08,149 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 46.658, 'stage': 'completion'}
+2026-12-03 11:21:08,176 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:08,177 INFO INPUT shapes={'input_ids': [1, 1449], 'attention_mask': [1, 1449], 'mm_token_type_ids': [1, 1449], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 4700}}
+2026-12-03 11:21:08,177 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 46.658, 'stage': 'completion'}
+2026-12-03 11:21:09,742 INFO END generate elapsed=1.6s
+2026-12-03 11:21:09,743 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 51.658, 'frames': 16}
+2026-12-03 11:21:11,079 INFO END decode_frames elapsed=1.3s
+2026-12-03 11:21:11,079 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 51.658, 'stage': 'completion'}
+2026-12-03 11:21:11,122 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:11,122 INFO INPUT shapes={'input_ids': [1, 2064], 'attention_mask': [1, 2064], 'mm_token_type_ids': [1, 2064], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 4700}}
+2026-12-03 11:21:11,122 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 51.658, 'stage': 'completion'}
+2026-12-03 11:21:12,773 INFO END generate elapsed=1.7s
+2026-12-03 11:21:12,774 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 56.658, 'frames': 21}
+2026-12-03 11:21:14,328 INFO END decode_frames elapsed=1.6s
+2026-12-03 11:21:14,328 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 56.658, 'stage': 'completion'}
+2026-12-03 11:21:14,380 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:14,381 INFO INPUT shapes={'input_ids': [1, 2679], 'attention_mask': [1, 2679], 'mm_token_type_ids': [1, 2679], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 4700}}
+2026-12-03 11:21:14,381 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 56.658, 'stage': 'completion'}
+2026-12-03 11:21:15,662 INFO END generate elapsed=1.3s
+2026-12-03 11:21:15,663 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 61.658, 'frames': 26}
+2026-12-03 11:21:17,520 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:21:17,521 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 61.658, 'stage': 'completion'}
+2026-12-03 11:21:17,593 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:17,593 INFO INPUT shapes={'input_ids': [1, 3294], 'attention_mask': [1, 3294], 'mm_token_type_ids': [1, 3294], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 4886}}
+2026-12-03 11:21:17,594 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 61.658, 'stage': 'completion'}
+2026-12-03 11:21:18,991 INFO END generate elapsed=1.4s
+2026-12-03 11:21:18,992 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 66.658, 'frames': 31}
+2026-12-03 11:21:21,321 INFO END decode_frames elapsed=2.3s
+2026-12-03 11:21:21,322 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 66.658, 'stage': 'completion'}
+2026-12-03 11:21:21,401 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:21,401 INFO INPUT shapes={'input_ids': [1, 3909], 'attention_mask': [1, 3909], 'mm_token_type_ids': [1, 3909], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5068}}
+2026-12-03 11:21:21,401 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 66.658, 'stage': 'completion'}
+2026-12-03 11:21:23,018 INFO END generate elapsed=1.6s
+2026-12-03 11:21:23,042 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 71.658, 'frames': 32}
+2026-12-03 11:21:25,189 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:21:25,190 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 71.658, 'stage': 'completion'}
+2026-12-03 11:21:25,272 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:25,273 INFO INPUT shapes={'input_ids': [1, 4032], 'attention_mask': [1, 4032], 'mm_token_type_ids': [1, 4032], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5286}}
+2026-12-03 11:21:25,273 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 71.658, 'stage': 'completion'}
+2026-12-03 11:21:26,932 INFO END generate elapsed=1.7s
+2026-12-03 11:21:26,933 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 76.658, 'frames': 32}
+2026-12-03 11:21:29,157 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:21:29,158 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 76.658, 'stage': 'completion'}
+2026-12-03 11:21:29,256 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:29,256 INFO INPUT shapes={'input_ids': [1, 4032], 'attention_mask': [1, 4032], 'mm_token_type_ids': [1, 4032], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:21:29,256 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 76.658, 'stage': 'completion'}
+2026-12-03 11:21:30,880 INFO END generate elapsed=1.6s
+2026-12-03 11:21:30,881 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 81.658, 'frames': 32}
+2026-12-03 11:21:32,872 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:21:32,872 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 81.658, 'stage': 'completion'}
+2026-12-03 11:21:32,944 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:32,945 INFO INPUT shapes={'input_ids': [1, 4032], 'attention_mask': [1, 4032], 'mm_token_type_ids': [1, 4032], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:21:32,945 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 81.658, 'stage': 'completion'}
+2026-12-03 11:21:34,565 INFO END generate elapsed=1.6s
+2026-12-03 11:21:34,566 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 86.658, 'frames': 32}
+2026-12-03 11:21:36,601 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:21:36,601 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 86.658, 'stage': 'completion'}
+2026-12-03 11:21:36,712 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:36,713 INFO INPUT shapes={'input_ids': [1, 4032], 'attention_mask': [1, 4032], 'mm_token_type_ids': [1, 4032], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:21:36,713 INFO START generate {'video_id': 'GX010021', 'step_id': 2, 'timestamp': 86.658, 'stage': 'completion'}
+2026-12-03 11:21:38,182 INFO END generate elapsed=1.5s
+2026-12-03 11:21:38,599 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 94.108, 'frames': 6}
+2026-12-03 11:21:39,373 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:21:39,373 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 94.108, 'stage': 'completion'}
+2026-12-03 11:21:39,392 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:39,392 INFO INPUT shapes={'input_ids': [1, 834], 'attention_mask': [1, 834], 'mm_token_type_ids': [1, 834], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:21:39,392 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 94.108, 'stage': 'completion'}
+2026-12-03 11:21:39,989 INFO END generate elapsed=0.6s
+2026-12-03 11:21:39,991 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 99.108, 'frames': 11}
+2026-12-03 11:21:41,133 INFO END decode_frames elapsed=1.1s
+2026-12-03 11:21:41,133 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 99.108, 'stage': 'completion'}
+2026-12-03 11:21:41,165 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:41,165 INFO INPUT shapes={'input_ids': [1, 1449], 'attention_mask': [1, 1449], 'mm_token_type_ids': [1, 1449], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:21:41,165 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 99.108, 'stage': 'completion'}
+2026-12-03 11:21:41,803 INFO END generate elapsed=0.6s
+2026-12-03 11:21:41,873 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 104.108, 'frames': 16}
+2026-12-03 11:21:43,212 INFO END decode_frames elapsed=1.3s
+2026-12-03 11:21:43,212 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 104.108, 'stage': 'completion'}
+2026-12-03 11:21:43,253 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:21:43,253 INFO INPUT shapes={'input_ids': [1, 2069], 'attention_mask': [1, 2069], 'mm_token_type_ids': [1, 2069], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:21:43,253 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 104.108, 'stage': 'completion'}
+2026-12-03 11:21:45,055 INFO END generate elapsed=1.8s
+2026-12-03 11:21:45,096 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 109.108, 'frames': 21}
+2026-12-03 11:21:46,783 INFO END decode_frames elapsed=1.7s
+2026-12-03 11:21:46,783 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 109.108, 'stage': 'completion'}
+2026-12-03 11:21:46,838 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:46,839 INFO INPUT shapes={'input_ids': [1, 2689], 'attention_mask': [1, 2689], 'mm_token_type_ids': [1, 2689], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:21:46,839 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 109.108, 'stage': 'completion'}
+2026-12-03 11:21:48,300 INFO END generate elapsed=1.5s
+2026-12-03 11:21:48,302 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 114.108, 'frames': 26}
+2026-12-03 11:21:50,069 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:21:50,070 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 114.108, 'stage': 'completion'}
+2026-12-03 11:21:50,127 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:50,127 INFO INPUT shapes={'input_ids': [1, 3309], 'attention_mask': [1, 3309], 'mm_token_type_ids': [1, 3309], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:21:50,127 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 114.108, 'stage': 'completion'}
+2026-12-03 11:21:51,209 INFO END generate elapsed=1.1s
+2026-12-03 11:21:51,211 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 119.108, 'frames': 31}
+2026-12-03 11:21:53,259 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:21:53,259 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 119.108, 'stage': 'completion'}
+2026-12-03 11:21:53,327 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:53,327 INFO INPUT shapes={'input_ids': [1, 3929], 'attention_mask': [1, 3929], 'mm_token_type_ids': [1, 3929], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:21:53,327 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 119.108, 'stage': 'completion'}
+2026-12-03 11:21:54,474 INFO END generate elapsed=1.1s
+2026-12-03 11:21:54,475 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 124.108, 'frames': 32}
+2026-12-03 11:21:56,572 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:21:56,572 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 124.108, 'stage': 'completion'}
+2026-12-03 11:21:56,643 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:56,643 INFO INPUT shapes={'input_ids': [1, 4054], 'attention_mask': [1, 4054], 'mm_token_type_ids': [1, 4054], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:21:56,643 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 124.108, 'stage': 'completion'}
+2026-12-03 11:21:57,807 INFO END generate elapsed=1.2s
+2026-12-03 11:21:57,808 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 129.108, 'frames': 32}
+2026-12-03 11:21:59,811 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:21:59,812 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 129.108, 'stage': 'completion'}
+2026-12-03 11:21:59,895 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:21:59,896 INFO INPUT shapes={'input_ids': [1, 4055], 'attention_mask': [1, 4055], 'mm_token_type_ids': [1, 4055], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:21:59,896 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 129.108, 'stage': 'completion'}
+2026-12-03 11:22:01,016 INFO END generate elapsed=1.1s
+2026-12-03 11:22:01,017 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 134.108, 'frames': 32}
+2026-12-03 11:22:02,914 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:22:02,915 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 134.108, 'stage': 'completion'}
+2026-12-03 11:22:02,991 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:02,992 INFO INPUT shapes={'input_ids': [1, 4056], 'attention_mask': [1, 4056], 'mm_token_type_ids': [1, 4056], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:02,992 INFO START generate {'video_id': 'GX010021', 'step_id': 3, 'timestamp': 134.108, 'stage': 'completion'}
+2026-12-03 11:22:05,228 INFO END generate elapsed=2.2s
+2026-12-03 11:22:05,231 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 139.748, 'frames': 6}
+2026-12-03 11:22:05,792 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:22:05,793 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 139.748, 'stage': 'completion'}
+2026-12-03 11:22:05,805 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:22:05,806 INFO INPUT shapes={'input_ids': [1, 840], 'attention_mask': [1, 840], 'mm_token_type_ids': [1, 840], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:22:05,806 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 139.748, 'stage': 'completion'}
+2026-12-03 11:22:13,212 INFO END generate elapsed=7.4s
+2026-12-03 11:22:13,213 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 144.748, 'frames': 11}
+2026-12-03 11:22:16,263 INFO END decode_frames elapsed=3.1s
+2026-12-03 11:22:16,264 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 144.748, 'stage': 'completion'}
+2026-12-03 11:22:16,289 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:22:16,290 INFO INPUT shapes={'input_ids': [1, 1460], 'attention_mask': [1, 1460], 'mm_token_type_ids': [1, 1460], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:22:16,290 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 144.748, 'stage': 'completion'}
+2026-12-03 11:22:17,346 INFO END generate elapsed=1.1s
+2026-12-03 11:22:17,392 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 149.748, 'frames': 16}
+2026-12-03 11:22:18,728 INFO END decode_frames elapsed=1.3s
+2026-12-03 11:22:18,729 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 149.748, 'stage': 'completion'}
+2026-12-03 11:22:18,765 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:22:18,765 INFO INPUT shapes={'input_ids': [1, 2080], 'attention_mask': [1, 2080], 'mm_token_type_ids': [1, 2080], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:22:18,766 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 149.748, 'stage': 'completion'}
+2026-12-03 11:22:19,487 INFO END generate elapsed=0.7s
+2026-12-03 11:22:19,488 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 154.748, 'frames': 21}
+2026-12-03 11:22:21,181 INFO END decode_frames elapsed=1.7s
+2026-12-03 11:22:21,182 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 154.748, 'stage': 'completion'}
+2026-12-03 11:22:21,228 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:22:21,229 INFO INPUT shapes={'input_ids': [1, 2700], 'attention_mask': [1, 2700], 'mm_token_type_ids': [1, 2700], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:22:21,229 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 154.748, 'stage': 'completion'}
+2026-12-03 11:22:22,600 INFO END generate elapsed=1.4s
+2026-12-03 11:22:22,603 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 159.748, 'frames': 26}
+2026-12-03 11:22:24,438 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:22:24,439 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 159.748, 'stage': 'completion'}
+2026-12-03 11:22:24,495 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:24,496 INFO INPUT shapes={'input_ids': [1, 3320], 'attention_mask': [1, 3320], 'mm_token_type_ids': [1, 3320], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:22:24,496 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 159.748, 'stage': 'completion'}
+2026-12-03 11:22:25,790 INFO END generate elapsed=1.3s
+2026-12-03 11:22:25,792 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 164.748, 'frames': 31}
+2026-12-03 11:22:27,914 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:22:27,915 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 164.748, 'stage': 'completion'}
+2026-12-03 11:22:27,975 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:27,976 INFO INPUT shapes={'input_ids': [1, 3940], 'attention_mask': [1, 3940], 'mm_token_type_ids': [1, 3940], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:22:27,976 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 164.748, 'stage': 'completion'}
+2026-12-03 11:22:29,346 INFO END generate elapsed=1.4s
+2026-12-03 11:22:29,347 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 169.748, 'frames': 32}
+2026-12-03 11:22:31,368 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:22:31,368 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 169.748, 'stage': 'completion'}
+2026-12-03 11:22:31,451 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:31,451 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:31,451 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 169.748, 'stage': 'completion'}
+2026-12-03 11:22:32,808 INFO END generate elapsed=1.4s
+2026-12-03 11:22:32,809 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 174.748, 'frames': 32}
+2026-12-03 11:22:34,977 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:22:34,977 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 174.748, 'stage': 'completion'}
+2026-12-03 11:22:35,046 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:35,046 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:35,046 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 174.748, 'stage': 'completion'}
+2026-12-03 11:22:36,349 INFO END generate elapsed=1.3s
+2026-12-03 11:22:36,350 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 179.748, 'frames': 32}
+2026-12-03 11:22:38,456 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:22:38,457 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 179.748, 'stage': 'completion'}
+2026-12-03 11:22:38,527 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:38,528 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:38,528 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 179.748, 'stage': 'completion'}
+2026-12-03 11:22:39,810 INFO END generate elapsed=1.3s
+2026-12-03 11:22:39,811 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 184.748, 'frames': 32}
+2026-12-03 11:22:41,895 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:22:41,896 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 184.748, 'stage': 'completion'}
+2026-12-03 11:22:41,964 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:41,964 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:41,965 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 184.748, 'stage': 'completion'}
+2026-12-03 11:22:43,238 INFO END generate elapsed=1.3s
+2026-12-03 11:22:43,239 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 189.748, 'frames': 32}
+2026-12-03 11:22:45,251 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:22:45,252 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 189.748, 'stage': 'completion'}
+2026-12-03 11:22:45,322 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:45,322 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:45,322 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 189.748, 'stage': 'completion'}
+2026-12-03 11:22:46,683 INFO END generate elapsed=1.4s
+2026-12-03 11:22:46,711 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 194.748, 'frames': 32}
+2026-12-03 11:22:48,703 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:22:48,703 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 194.748, 'stage': 'completion'}
+2026-12-03 11:22:48,770 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:48,771 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:48,771 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 194.748, 'stage': 'completion'}
+2026-12-03 11:22:50,062 INFO END generate elapsed=1.3s
+2026-12-03 11:22:50,064 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 199.748, 'frames': 32}
+2026-12-03 11:22:52,240 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:22:52,241 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 199.748, 'stage': 'completion'}
+2026-12-03 11:22:52,318 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:52,319 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:52,319 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 199.748, 'stage': 'completion'}
+2026-12-03 11:22:53,604 INFO END generate elapsed=1.3s
+2026-12-03 11:22:53,605 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 204.748, 'frames': 32}
+2026-12-03 11:22:55,490 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:22:55,490 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 204.748, 'stage': 'completion'}
+2026-12-03 11:22:55,562 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:22:55,562 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:22:55,562 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 204.748, 'stage': 'completion'}
+2026-12-03 11:22:56,992 INFO END generate elapsed=1.4s
+2026-12-03 11:22:56,993 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 209.748, 'frames': 32}
+2026-12-03 11:23:00,067 INFO END decode_frames elapsed=3.1s
+2026-12-03 11:23:00,067 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 209.748, 'stage': 'completion'}
+2026-12-03 11:23:00,145 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:00,145 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:00,145 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 209.748, 'stage': 'completion'}
+2026-12-03 11:23:01,511 INFO END generate elapsed=1.4s
+2026-12-03 11:23:01,513 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 214.748, 'frames': 32}
+2026-12-03 11:23:03,626 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:23:03,627 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 214.748, 'stage': 'completion'}
+2026-12-03 11:23:03,696 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:03,696 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:03,696 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 214.748, 'stage': 'completion'}
+2026-12-03 11:23:05,094 INFO END generate elapsed=1.4s
+2026-12-03 11:23:05,096 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 219.748, 'frames': 32}
+2026-12-03 11:23:07,561 INFO END decode_frames elapsed=2.5s
+2026-12-03 11:23:07,561 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 219.748, 'stage': 'completion'}
+2026-12-03 11:23:07,626 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:07,627 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:07,627 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 219.748, 'stage': 'completion'}
+2026-12-03 11:23:09,036 INFO END generate elapsed=1.4s
+2026-12-03 11:23:09,038 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 224.748, 'frames': 32}
+2026-12-03 11:23:11,123 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:23:11,124 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 224.748, 'stage': 'completion'}
+2026-12-03 11:23:11,193 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:11,193 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:11,193 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 224.748, 'stage': 'completion'}
+2026-12-03 11:23:12,587 INFO END generate elapsed=1.4s
+2026-12-03 11:23:12,588 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 229.748, 'frames': 32}
+2026-12-03 11:23:14,549 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:23:14,550 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 229.748, 'stage': 'completion'}
+2026-12-03 11:23:14,620 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:14,621 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:14,621 INFO START generate {'video_id': 'GX010021', 'step_id': 4, 'timestamp': 229.748, 'stage': 'completion'}
+2026-12-03 11:23:16,013 INFO END generate elapsed=1.4s
+2026-12-03 11:23:16,014 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 236.088, 'frames': 6}
+2026-12-03 11:23:16,617 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:23:16,618 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 236.088, 'stage': 'completion'}
+2026-12-03 11:23:16,630 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:16,631 INFO INPUT shapes={'input_ids': [1, 837], 'attention_mask': [1, 837], 'mm_token_type_ids': [1, 837], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:23:16,631 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 236.088, 'stage': 'completion'}
+2026-12-03 11:23:17,190 INFO END generate elapsed=0.6s
+2026-12-03 11:23:17,191 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 241.088, 'frames': 11}
+2026-12-03 11:23:18,195 INFO END decode_frames elapsed=1.0s
+2026-12-03 11:23:18,195 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 241.088, 'stage': 'completion'}
+2026-12-03 11:23:18,225 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:18,226 INFO INPUT shapes={'input_ids': [1, 1457], 'attention_mask': [1, 1457], 'mm_token_type_ids': [1, 1457], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:23:18,226 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 241.088, 'stage': 'completion'}
+2026-12-03 11:23:19,500 INFO END generate elapsed=1.3s
+2026-12-03 11:23:19,555 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 246.088, 'frames': 16}
+2026-12-03 11:23:20,828 INFO END decode_frames elapsed=1.3s
+2026-12-03 11:23:20,829 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 246.088, 'stage': 'completion'}
+2026-12-03 11:23:20,863 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:20,863 INFO INPUT shapes={'input_ids': [1, 2077], 'attention_mask': [1, 2077], 'mm_token_type_ids': [1, 2077], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:23:20,863 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 246.088, 'stage': 'completion'}
+2026-12-03 11:23:22,194 INFO END generate elapsed=1.3s
+2026-12-03 11:23:22,195 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 251.088, 'frames': 21}
+2026-12-03 11:23:23,678 INFO END decode_frames elapsed=1.5s
+2026-12-03 11:23:23,678 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 251.088, 'stage': 'completion'}
+2026-12-03 11:23:23,727 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:23,727 INFO INPUT shapes={'input_ids': [1, 2697], 'attention_mask': [1, 2697], 'mm_token_type_ids': [1, 2697], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:23:23,728 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 251.088, 'stage': 'completion'}
+2026-12-03 11:23:24,488 INFO END generate elapsed=0.8s
+2026-12-03 11:23:24,489 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 256.08799999999997, 'frames': 26}
+2026-12-03 11:23:26,313 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:23:26,313 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 256.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:26,368 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:26,369 INFO INPUT shapes={'input_ids': [1, 3317], 'attention_mask': [1, 3317], 'mm_token_type_ids': [1, 3317], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:23:26,369 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 256.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:27,795 INFO END generate elapsed=1.4s
+2026-12-03 11:23:27,797 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 261.08799999999997, 'frames': 31}
+2026-12-03 11:23:29,742 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:23:29,742 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 261.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:29,807 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:29,808 INFO INPUT shapes={'input_ids': [1, 3937], 'attention_mask': [1, 3937], 'mm_token_type_ids': [1, 3937], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:23:29,808 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 261.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:31,310 INFO END generate elapsed=1.5s
+2026-12-03 11:23:31,312 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 266.08799999999997, 'frames': 32}
+2026-12-03 11:23:33,415 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:23:33,416 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 266.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:33,490 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:33,490 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:33,490 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 266.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:35,002 INFO END generate elapsed=1.5s
+2026-12-03 11:23:35,004 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 271.08799999999997, 'frames': 32}
+2026-12-03 11:23:37,042 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:23:37,043 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 271.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:37,108 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:37,109 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:37,109 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 271.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:38,608 INFO END generate elapsed=1.5s
+2026-12-03 11:23:38,610 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 276.08799999999997, 'frames': 32}
+2026-12-03 11:23:40,570 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:23:40,570 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 276.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:40,639 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:40,640 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:40,640 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 276.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:42,150 INFO END generate elapsed=1.5s
+2026-12-03 11:23:42,152 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 281.08799999999997, 'frames': 32}
+2026-12-03 11:23:44,148 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:23:44,149 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 281.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:44,211 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:44,212 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:44,212 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 281.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:45,912 INFO END generate elapsed=1.7s
+2026-12-03 11:23:45,912 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 286.08799999999997, 'frames': 32}
+2026-12-03 11:23:48,046 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:23:48,047 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 286.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:48,117 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:48,117 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:48,117 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 286.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:49,820 INFO END generate elapsed=1.7s
+2026-12-03 11:23:49,822 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 291.08799999999997, 'frames': 32}
+2026-12-03 11:23:51,871 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:23:51,872 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 291.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:51,950 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:23:51,951 INFO INPUT shapes={'input_ids': [1, 4061], 'attention_mask': [1, 4061], 'mm_token_type_ids': [1, 4061], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:23:51,951 INFO START generate {'video_id': 'GX010021', 'step_id': 5, 'timestamp': 291.08799999999997, 'stage': 'completion'}
+2026-12-03 11:23:53,670 INFO END generate elapsed=1.7s
+2026-12-03 11:23:53,672 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 299.698, 'frames': 6}
+2026-12-03 11:23:54,381 INFO END decode_frames elapsed=0.7s
+2026-12-03 11:23:54,382 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 299.698, 'stage': 'completion'}
+2026-12-03 11:23:54,399 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:54,399 INFO INPUT shapes={'input_ids': [1, 851], 'attention_mask': [1, 851], 'mm_token_type_ids': [1, 851], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:23:54,399 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 299.698, 'stage': 'completion'}
+2026-12-03 11:23:55,655 INFO END generate elapsed=1.3s
+2026-12-03 11:23:55,657 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 304.698, 'frames': 11}
+2026-12-03 11:23:57,014 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:23:57,015 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 304.698, 'stage': 'completion'}
+2026-12-03 11:23:57,040 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:57,041 INFO INPUT shapes={'input_ids': [1, 1471], 'attention_mask': [1, 1471], 'mm_token_type_ids': [1, 1471], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:23:57,041 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 304.698, 'stage': 'completion'}
+2026-12-03 11:23:58,509 INFO END generate elapsed=1.5s
+2026-12-03 11:23:58,511 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 309.698, 'frames': 16}
+2026-12-03 11:23:59,885 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:23:59,885 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 309.698, 'stage': 'completion'}
+2026-12-03 11:23:59,927 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:23:59,928 INFO INPUT shapes={'input_ids': [1, 2091], 'attention_mask': [1, 2091], 'mm_token_type_ids': [1, 2091], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:23:59,928 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 309.698, 'stage': 'completion'}
+2026-12-03 11:24:02,005 INFO END generate elapsed=2.1s
+2026-12-03 11:24:02,006 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 314.698, 'frames': 21}
+2026-12-03 11:24:03,876 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:24:03,877 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 314.698, 'stage': 'completion'}
+2026-12-03 11:24:03,924 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:24:03,924 INFO INPUT shapes={'input_ids': [1, 2711], 'attention_mask': [1, 2711], 'mm_token_type_ids': [1, 2711], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:24:03,924 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 314.698, 'stage': 'completion'}
+2026-12-03 11:24:05,743 INFO END generate elapsed=1.8s
+2026-12-03 11:24:05,745 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 319.698, 'frames': 26}
+2026-12-03 11:24:07,539 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:24:07,539 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 319.698, 'stage': 'completion'}
+2026-12-03 11:24:07,593 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:07,593 INFO INPUT shapes={'input_ids': [1, 3331], 'attention_mask': [1, 3331], 'mm_token_type_ids': [1, 3331], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:24:07,593 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 319.698, 'stage': 'completion'}
+2026-12-03 11:24:09,501 INFO END generate elapsed=1.9s
+2026-12-03 11:24:09,503 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 324.698, 'frames': 31}
+2026-12-03 11:24:11,591 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:24:11,592 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 324.698, 'stage': 'completion'}
+2026-12-03 11:24:11,660 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:11,660 INFO INPUT shapes={'input_ids': [1, 3951], 'attention_mask': [1, 3951], 'mm_token_type_ids': [1, 3951], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:24:11,661 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 324.698, 'stage': 'completion'}
+2026-12-03 11:24:13,654 INFO END generate elapsed=2.0s
+2026-12-03 11:24:13,655 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 329.698, 'frames': 32}
+2026-12-03 11:24:15,763 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:24:15,764 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 329.698, 'stage': 'completion'}
+2026-12-03 11:24:15,833 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:15,834 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:15,834 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 329.698, 'stage': 'completion'}
+2026-12-03 11:24:17,882 INFO END generate elapsed=2.0s
+2026-12-03 11:24:17,883 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 334.698, 'frames': 32}
+2026-12-03 11:24:19,959 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:24:19,960 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 334.698, 'stage': 'completion'}
+2026-12-03 11:24:20,030 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:20,030 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:20,030 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 334.698, 'stage': 'completion'}
+2026-12-03 11:24:21,619 INFO END generate elapsed=1.6s
+2026-12-03 11:24:21,621 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 339.698, 'frames': 32}
+2026-12-03 11:24:23,805 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:24:23,806 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 339.698, 'stage': 'completion'}
+2026-12-03 11:24:23,880 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:23,880 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:23,880 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 339.698, 'stage': 'completion'}
+2026-12-03 11:24:25,545 INFO END generate elapsed=1.7s
+2026-12-03 11:24:25,546 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 344.698, 'frames': 32}
+2026-12-03 11:24:27,543 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:24:27,543 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 344.698, 'stage': 'completion'}
+2026-12-03 11:24:27,612 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:27,613 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:27,613 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 344.698, 'stage': 'completion'}
+2026-12-03 11:24:29,302 INFO END generate elapsed=1.7s
+2026-12-03 11:24:29,304 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 349.698, 'frames': 32}
+2026-12-03 11:24:31,463 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:24:31,463 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 349.698, 'stage': 'completion'}
+2026-12-03 11:24:31,533 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:31,533 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:31,533 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 349.698, 'stage': 'completion'}
+2026-12-03 11:24:33,215 INFO END generate elapsed=1.7s
+2026-12-03 11:24:33,217 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 354.698, 'frames': 32}
+2026-12-03 11:24:35,258 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:24:35,258 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 354.698, 'stage': 'completion'}
+2026-12-03 11:24:35,328 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:35,328 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:35,328 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 354.698, 'stage': 'completion'}
+2026-12-03 11:24:37,668 INFO END generate elapsed=2.3s
+2026-12-03 11:24:37,671 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 359.698, 'frames': 32}
+2026-12-03 11:24:39,731 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:24:39,731 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 359.698, 'stage': 'completion'}
+2026-12-03 11:24:39,800 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:39,801 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:39,801 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 359.698, 'stage': 'completion'}
+2026-12-03 11:24:42,061 INFO END generate elapsed=2.3s
+2026-12-03 11:24:42,064 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 364.698, 'frames': 32}
+2026-12-03 11:24:44,014 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:24:44,014 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 364.698, 'stage': 'completion'}
+2026-12-03 11:24:44,079 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:44,079 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:44,079 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 364.698, 'stage': 'completion'}
+2026-12-03 11:24:46,444 INFO END generate elapsed=2.4s
+2026-12-03 11:24:46,445 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 369.698, 'frames': 32}
+2026-12-03 11:24:48,240 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:24:48,241 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 369.698, 'stage': 'completion'}
+2026-12-03 11:24:48,316 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:48,317 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:48,317 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 369.698, 'stage': 'completion'}
+2026-12-03 11:24:50,053 INFO END generate elapsed=1.7s
+2026-12-03 11:24:50,055 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 374.698, 'frames': 32}
+2026-12-03 11:24:52,137 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:24:52,138 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 374.698, 'stage': 'completion'}
+2026-12-03 11:24:52,209 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:52,210 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:52,210 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 374.698, 'stage': 'completion'}
+2026-12-03 11:24:53,129 INFO END generate elapsed=0.9s
+2026-12-03 11:24:53,131 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 379.698, 'frames': 32}
+2026-12-03 11:24:54,958 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:24:54,959 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 379.698, 'stage': 'completion'}
+2026-12-03 11:24:55,028 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:55,029 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:55,029 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 379.698, 'stage': 'completion'}
+2026-12-03 11:24:56,721 INFO END generate elapsed=1.7s
+2026-12-03 11:24:56,724 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 384.698, 'frames': 32}
+2026-12-03 11:24:58,686 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:24:58,686 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 384.698, 'stage': 'completion'}
+2026-12-03 11:24:58,749 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:24:58,750 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:24:58,750 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 384.698, 'stage': 'completion'}
+2026-12-03 11:25:00,418 INFO END generate elapsed=1.7s
+2026-12-03 11:25:00,419 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 389.698, 'frames': 32}
+2026-12-03 11:25:02,311 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:02,312 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 389.698, 'stage': 'completion'}
+2026-12-03 11:25:02,381 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:02,382 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:02,382 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 389.698, 'stage': 'completion'}
+2026-12-03 11:25:04,663 INFO END generate elapsed=2.3s
+2026-12-03 11:25:04,664 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 394.698, 'frames': 32}
+2026-12-03 11:25:06,313 INFO END decode_frames elapsed=1.6s
+2026-12-03 11:25:06,314 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 394.698, 'stage': 'completion'}
+2026-12-03 11:25:06,378 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:06,379 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:06,379 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 394.698, 'stage': 'completion'}
+2026-12-03 11:25:07,298 INFO END generate elapsed=0.9s
+2026-12-03 11:25:07,299 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 399.698, 'frames': 32}
+2026-12-03 11:25:09,209 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:09,210 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 399.698, 'stage': 'completion'}
+2026-12-03 11:25:09,280 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:09,280 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:09,281 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 399.698, 'stage': 'completion'}
+2026-12-03 11:25:11,443 INFO END generate elapsed=2.2s
+2026-12-03 11:25:11,444 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 404.698, 'frames': 32}
+2026-12-03 11:25:13,357 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:13,358 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 404.698, 'stage': 'completion'}
+2026-12-03 11:25:13,427 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:13,427 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:13,427 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 404.698, 'stage': 'completion'}
+2026-12-03 11:25:15,693 INFO END generate elapsed=2.3s
+2026-12-03 11:25:15,695 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 409.698, 'frames': 32}
+2026-12-03 11:25:17,578 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:17,579 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 409.698, 'stage': 'completion'}
+2026-12-03 11:25:17,649 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:17,650 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:17,650 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 409.698, 'stage': 'completion'}
+2026-12-03 11:25:18,568 INFO END generate elapsed=0.9s
+2026-12-03 11:25:18,569 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 414.698, 'frames': 32}
+2026-12-03 11:25:20,497 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:20,497 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 414.698, 'stage': 'completion'}
+2026-12-03 11:25:20,568 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:20,569 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:20,569 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 414.698, 'stage': 'completion'}
+2026-12-03 11:25:22,489 INFO END generate elapsed=1.9s
+2026-12-03 11:25:22,491 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 419.698, 'frames': 32}
+2026-12-03 11:25:24,940 INFO END decode_frames elapsed=2.4s
+2026-12-03 11:25:24,940 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 419.698, 'stage': 'completion'}
+2026-12-03 11:25:25,014 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:25,015 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:25,015 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 419.698, 'stage': 'completion'}
+2026-12-03 11:25:27,280 INFO END generate elapsed=2.3s
+2026-12-03 11:25:27,281 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 424.698, 'frames': 32}
+2026-12-03 11:25:29,345 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:25:29,346 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 424.698, 'stage': 'completion'}
+2026-12-03 11:25:29,414 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:29,414 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:29,414 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 424.698, 'stage': 'completion'}
+2026-12-03 11:25:31,858 INFO END generate elapsed=2.4s
+2026-12-03 11:25:31,859 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 429.698, 'frames': 32}
+2026-12-03 11:25:33,675 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:25:33,676 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 429.698, 'stage': 'completion'}
+2026-12-03 11:25:33,744 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:33,744 INFO INPUT shapes={'input_ids': [1, 4075], 'attention_mask': [1, 4075], 'mm_token_type_ids': [1, 4075], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:33,744 INFO START generate {'video_id': 'GX010021', 'step_id': 6, 'timestamp': 429.698, 'stage': 'completion'}
+2026-12-03 11:25:35,979 INFO END generate elapsed=2.2s
+2026-12-03 11:25:35,980 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 437.658, 'frames': 6}
+2026-12-03 11:25:36,578 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:25:36,578 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 437.658, 'stage': 'completion'}
+2026-12-03 11:25:36,594 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:25:36,594 INFO INPUT shapes={'input_ids': [1, 842], 'attention_mask': [1, 842], 'mm_token_type_ids': [1, 842], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:25:36,594 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 437.658, 'stage': 'completion'}
+2026-12-03 11:25:37,519 INFO END generate elapsed=0.9s
+2026-12-03 11:25:37,520 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 442.658, 'frames': 11}
+2026-12-03 11:25:38,358 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:25:38,358 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 442.658, 'stage': 'completion'}
+2026-12-03 11:25:38,383 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:25:38,383 INFO INPUT shapes={'input_ids': [1, 1462], 'attention_mask': [1, 1462], 'mm_token_type_ids': [1, 1462], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:25:38,383 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 442.658, 'stage': 'completion'}
+2026-12-03 11:25:40,226 INFO END generate elapsed=1.8s
+2026-12-03 11:25:40,227 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 447.658, 'frames': 16}
+2026-12-03 11:25:41,334 INFO END decode_frames elapsed=1.1s
+2026-12-03 11:25:41,335 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 447.658, 'stage': 'completion'}
+2026-12-03 11:25:41,377 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:25:41,377 INFO INPUT shapes={'input_ids': [1, 2082], 'attention_mask': [1, 2082], 'mm_token_type_ids': [1, 2082], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:25:41,377 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 447.658, 'stage': 'completion'}
+2026-12-03 11:25:42,691 INFO END generate elapsed=1.3s
+2026-12-03 11:25:42,693 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 452.658, 'frames': 21}
+2026-12-03 11:25:44,135 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:25:44,136 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 452.658, 'stage': 'completion'}
+2026-12-03 11:25:44,181 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:25:44,181 INFO INPUT shapes={'input_ids': [1, 2702], 'attention_mask': [1, 2702], 'mm_token_type_ids': [1, 2702], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:25:44,181 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 452.658, 'stage': 'completion'}
+2026-12-03 11:25:45,837 INFO END generate elapsed=1.7s
+2026-12-03 11:25:45,839 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 457.658, 'frames': 26}
+2026-12-03 11:25:47,588 INFO END decode_frames elapsed=1.7s
+2026-12-03 11:25:47,588 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 457.658, 'stage': 'completion'}
+2026-12-03 11:25:47,645 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:47,646 INFO INPUT shapes={'input_ids': [1, 3322], 'attention_mask': [1, 3322], 'mm_token_type_ids': [1, 3322], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:25:47,646 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 457.658, 'stage': 'completion'}
+2026-12-03 11:25:48,963 INFO END generate elapsed=1.3s
+2026-12-03 11:25:48,964 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 462.658, 'frames': 31}
+2026-12-03 11:25:50,874 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:25:50,874 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 462.658, 'stage': 'completion'}
+2026-12-03 11:25:50,944 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:50,944 INFO INPUT shapes={'input_ids': [1, 3942], 'attention_mask': [1, 3942], 'mm_token_type_ids': [1, 3942], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:25:50,945 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 462.658, 'stage': 'completion'}
+2026-12-03 11:25:52,379 INFO END generate elapsed=1.4s
+2026-12-03 11:25:52,705 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 467.658, 'frames': 32}
+2026-12-03 11:25:54,678 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:25:54,678 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 467.658, 'stage': 'completion'}
+2026-12-03 11:25:54,746 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:54,746 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:54,746 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 467.658, 'stage': 'completion'}
+2026-12-03 11:25:56,131 INFO END generate elapsed=1.4s
+2026-12-03 11:25:56,132 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 472.658, 'frames': 32}
+2026-12-03 11:25:58,179 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:25:58,180 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 472.658, 'stage': 'completion'}
+2026-12-03 11:25:58,251 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:25:58,251 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:25:58,251 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 472.658, 'stage': 'completion'}
+2026-12-03 11:25:59,253 INFO END generate elapsed=1.0s
+2026-12-03 11:25:59,254 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 477.658, 'frames': 32}
+2026-12-03 11:26:01,465 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:26:01,466 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 477.658, 'stage': 'completion'}
+2026-12-03 11:26:01,547 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:01,547 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:01,547 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 477.658, 'stage': 'completion'}
+2026-12-03 11:26:02,840 INFO END generate elapsed=1.3s
+2026-12-03 11:26:02,841 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 482.658, 'frames': 32}
+2026-12-03 11:26:04,871 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:26:04,872 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 482.658, 'stage': 'completion'}
+2026-12-03 11:26:04,946 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:04,947 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:04,947 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 482.658, 'stage': 'completion'}
+2026-12-03 11:26:06,653 INFO END generate elapsed=1.7s
+2026-12-03 11:26:06,655 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 487.658, 'frames': 32}
+2026-12-03 11:26:08,669 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:26:08,670 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 487.658, 'stage': 'completion'}
+2026-12-03 11:26:08,738 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:08,739 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:08,739 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 487.658, 'stage': 'completion'}
+2026-12-03 11:26:10,431 INFO END generate elapsed=1.7s
+2026-12-03 11:26:10,433 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 492.658, 'frames': 32}
+2026-12-03 11:26:12,560 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:26:12,560 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 492.658, 'stage': 'completion'}
+2026-12-03 11:26:12,627 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:12,628 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:12,628 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 492.658, 'stage': 'completion'}
+2026-12-03 11:26:14,191 INFO END generate elapsed=1.6s
+2026-12-03 11:26:14,192 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 497.658, 'frames': 32}
+2026-12-03 11:26:16,262 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:26:16,263 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 497.658, 'stage': 'completion'}
+2026-12-03 11:26:16,327 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:16,328 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:16,328 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 497.658, 'stage': 'completion'}
+2026-12-03 11:26:17,991 INFO END generate elapsed=1.7s
+2026-12-03 11:26:17,993 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 502.658, 'frames': 32}
+2026-12-03 11:26:19,813 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:26:19,814 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 502.658, 'stage': 'completion'}
+2026-12-03 11:26:19,877 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:19,877 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:19,877 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 502.658, 'stage': 'completion'}
+2026-12-03 11:26:21,458 INFO END generate elapsed=1.6s
+2026-12-03 11:26:21,459 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 507.658, 'frames': 32}
+2026-12-03 11:26:23,346 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:26:23,347 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 507.658, 'stage': 'completion'}
+2026-12-03 11:26:23,424 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:23,424 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:23,424 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 507.658, 'stage': 'completion'}
+2026-12-03 11:26:25,039 INFO END generate elapsed=1.6s
+2026-12-03 11:26:25,041 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 512.658, 'frames': 32}
+2026-12-03 11:26:27,066 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:26:27,066 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 512.658, 'stage': 'completion'}
+2026-12-03 11:26:27,142 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:27,143 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:27,143 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 512.658, 'stage': 'completion'}
+2026-12-03 11:26:28,726 INFO END generate elapsed=1.6s
+2026-12-03 11:26:28,729 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 517.658, 'frames': 32}
+2026-12-03 11:26:30,880 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:26:30,880 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 517.658, 'stage': 'completion'}
+2026-12-03 11:26:30,946 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:30,946 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:30,947 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 517.658, 'stage': 'completion'}
+2026-12-03 11:26:32,534 INFO END generate elapsed=1.6s
+2026-12-03 11:26:32,536 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 522.658, 'frames': 32}
+2026-12-03 11:26:34,591 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:26:34,592 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 522.658, 'stage': 'completion'}
+2026-12-03 11:26:34,654 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:34,655 INFO INPUT shapes={'input_ids': [1, 4066], 'attention_mask': [1, 4066], 'mm_token_type_ids': [1, 4066], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:26:34,655 INFO START generate {'video_id': 'GX010021', 'step_id': 7, 'timestamp': 522.658, 'stage': 'completion'}
+2026-12-03 11:26:36,215 INFO END generate elapsed=1.6s
+2026-12-03 11:26:36,216 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 531.0, 'frames': 6}
+2026-12-03 11:26:36,737 INFO END decode_frames elapsed=0.5s
+2026-12-03 11:26:36,737 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 531.0, 'stage': 'completion'}
+2026-12-03 11:26:36,754 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:26:36,755 INFO INPUT shapes={'input_ids': [1, 840], 'attention_mask': [1, 840], 'mm_token_type_ids': [1, 840], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:26:36,755 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 531.0, 'stage': 'completion'}
+2026-12-03 11:26:37,675 INFO END generate elapsed=0.9s
+2026-12-03 11:26:37,677 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 536.0, 'frames': 11}
+2026-12-03 11:26:38,394 INFO END decode_frames elapsed=0.7s
+2026-12-03 11:26:38,394 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 536.0, 'stage': 'completion'}
+2026-12-03 11:26:38,414 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:26:38,415 INFO INPUT shapes={'input_ids': [1, 1460], 'attention_mask': [1, 1460], 'mm_token_type_ids': [1, 1460], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5510}}
+2026-12-03 11:26:38,415 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 536.0, 'stage': 'completion'}
+2026-12-03 11:26:45,876 INFO END generate elapsed=7.5s
+2026-12-03 11:26:45,878 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 541.0, 'frames': 16}
+2026-12-03 11:26:46,986 INFO END decode_frames elapsed=1.1s
+2026-12-03 11:26:46,987 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 541.0, 'stage': 'completion'}
+2026-12-03 11:26:47,022 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:26:47,023 INFO INPUT shapes={'input_ids': [1, 2080], 'attention_mask': [1, 2080], 'mm_token_type_ids': [1, 2080], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5510}}
+2026-12-03 11:26:47,023 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 541.0, 'stage': 'completion'}
+2026-12-03 11:26:47,834 INFO END generate elapsed=0.8s
+2026-12-03 11:26:47,836 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 546.0, 'frames': 21}
+2026-12-03 11:26:49,195 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:26:49,196 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 546.0, 'stage': 'completion'}
+2026-12-03 11:26:49,238 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:26:49,238 INFO INPUT shapes={'input_ids': [1, 2700], 'attention_mask': [1, 2700], 'mm_token_type_ids': [1, 2700], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5510}}
+2026-12-03 11:26:49,238 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 546.0, 'stage': 'completion'}
+2026-12-03 11:26:50,097 INFO END generate elapsed=0.9s
+2026-12-03 11:26:50,099 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 551.0, 'frames': 26}
+2026-12-03 11:26:51,731 INFO END decode_frames elapsed=1.6s
+2026-12-03 11:26:51,731 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 551.0, 'stage': 'completion'}
+2026-12-03 11:26:51,804 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:26:51,804 INFO INPUT shapes={'input_ids': [1, 3320], 'attention_mask': [1, 3320], 'mm_token_type_ids': [1, 3320], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5510}}
+2026-12-03 11:26:51,804 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 551.0, 'stage': 'completion'}
+2026-12-03 11:26:59,399 INFO END generate elapsed=7.6s
+2026-12-03 11:26:59,400 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 556.0, 'frames': 31}
+2026-12-03 11:27:01,343 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:27:01,344 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 556.0, 'stage': 'completion'}
+2026-12-03 11:27:01,421 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:01,422 INFO INPUT shapes={'input_ids': [1, 3940], 'attention_mask': [1, 3940], 'mm_token_type_ids': [1, 3940], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5510}}
+2026-12-03 11:27:01,422 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 556.0, 'stage': 'completion'}
+2026-12-03 11:27:03,249 INFO END generate elapsed=1.8s
+2026-12-03 11:27:03,251 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 561.0, 'frames': 32}
+2026-12-03 11:27:05,617 INFO END decode_frames elapsed=2.4s
+2026-12-03 11:27:05,617 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 561.0, 'stage': 'completion'}
+2026-12-03 11:27:05,684 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:05,684 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:27:05,684 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 561.0, 'stage': 'completion'}
+2026-12-03 11:27:07,092 INFO END generate elapsed=1.4s
+2026-12-03 11:27:07,094 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 566.0, 'frames': 32}
+2026-12-03 11:27:09,164 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:27:09,165 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 566.0, 'stage': 'completion'}
+2026-12-03 11:27:09,234 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:09,234 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:27:09,235 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 566.0, 'stage': 'completion'}
+2026-12-03 11:27:10,495 INFO END generate elapsed=1.3s
+2026-12-03 11:27:10,496 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 571.0, 'frames': 32}
+2026-12-03 11:27:12,492 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:27:12,492 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 571.0, 'stage': 'completion'}
+2026-12-03 11:27:12,559 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:12,559 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:27:12,559 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 571.0, 'stage': 'completion'}
+2026-12-03 11:27:13,781 INFO END generate elapsed=1.2s
+2026-12-03 11:27:13,784 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 576.0, 'frames': 32}
+2026-12-03 11:27:15,682 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:27:15,683 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 576.0, 'stage': 'completion'}
+2026-12-03 11:27:15,781 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:15,782 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5510}}
+2026-12-03 11:27:15,782 INFO START generate {'video_id': 'GX010021', 'step_id': 8, 'timestamp': 576.0, 'stage': 'completion'}
+2026-12-03 11:27:18,189 INFO END generate elapsed=2.4s
+2026-12-03 11:27:18,225 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 586.0, 'frames': 6}
+2026-12-03 11:27:18,799 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:27:18,800 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 586.0, 'stage': 'completion'}
+2026-12-03 11:27:18,822 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:18,822 INFO INPUT shapes={'input_ids': [1, 840], 'attention_mask': [1, 840], 'mm_token_type_ids': [1, 840], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5510}}
+2026-12-03 11:27:18,822 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 586.0, 'stage': 'completion'}
+2026-12-03 11:27:26,137 INFO END generate elapsed=7.3s
+2026-12-03 11:27:26,139 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 591.0, 'frames': 11}
+2026-12-03 11:27:26,983 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:27:26,983 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 591.0, 'stage': 'completion'}
+2026-12-03 11:27:27,014 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:27,014 INFO INPUT shapes={'input_ids': [1, 1460], 'attention_mask': [1, 1460], 'mm_token_type_ids': [1, 1460], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5514}}
+2026-12-03 11:27:27,014 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 591.0, 'stage': 'completion'}
+2026-12-03 11:27:27,842 INFO END generate elapsed=0.8s
+2026-12-03 11:27:27,843 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 596.0, 'frames': 16}
+2026-12-03 11:27:29,131 INFO END decode_frames elapsed=1.3s
+2026-12-03 11:27:29,131 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 596.0, 'stage': 'completion'}
+2026-12-03 11:27:29,169 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:29,169 INFO INPUT shapes={'input_ids': [1, 2080], 'attention_mask': [1, 2080], 'mm_token_type_ids': [1, 2080], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5514}}
+2026-12-03 11:27:29,169 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 596.0, 'stage': 'completion'}
+2026-12-03 11:27:30,179 INFO END generate elapsed=1.0s
+2026-12-03 11:27:30,215 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 601.0, 'frames': 21}
+2026-12-03 11:27:31,747 INFO END decode_frames elapsed=1.5s
+2026-12-03 11:27:31,748 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 601.0, 'stage': 'completion'}
+2026-12-03 11:27:31,808 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:31,809 INFO INPUT shapes={'input_ids': [1, 2700], 'attention_mask': [1, 2700], 'mm_token_type_ids': [1, 2700], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5514}}
+2026-12-03 11:27:31,809 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 601.0, 'stage': 'completion'}
+2026-12-03 11:27:32,688 INFO END generate elapsed=0.9s
+2026-12-03 11:27:32,689 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 606.0, 'frames': 26}
+2026-12-03 11:27:34,536 INFO END decode_frames elapsed=1.8s
+2026-12-03 11:27:34,537 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 606.0, 'stage': 'completion'}
+2026-12-03 11:27:34,597 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:34,597 INFO INPUT shapes={'input_ids': [1, 3320], 'attention_mask': [1, 3320], 'mm_token_type_ids': [1, 3320], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5514}}
+2026-12-03 11:27:34,597 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 606.0, 'stage': 'completion'}
+2026-12-03 11:27:35,717 INFO END generate elapsed=1.1s
+2026-12-03 11:27:35,718 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 611.0, 'frames': 31}
+2026-12-03 11:27:37,878 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:27:37,879 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 611.0, 'stage': 'completion'}
+2026-12-03 11:27:37,941 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:37,941 INFO INPUT shapes={'input_ids': [1, 3940], 'attention_mask': [1, 3940], 'mm_token_type_ids': [1, 3940], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5514}}
+2026-12-03 11:27:37,942 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 611.0, 'stage': 'completion'}
+2026-12-03 11:27:39,709 INFO END generate elapsed=1.8s
+2026-12-03 11:27:39,710 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 616.0, 'frames': 32}
+2026-12-03 11:27:41,880 INFO END decode_frames elapsed=2.2s
+2026-12-03 11:27:41,881 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 616.0, 'stage': 'completion'}
+2026-12-03 11:27:41,952 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:41,953 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:27:41,953 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 616.0, 'stage': 'completion'}
+2026-12-03 11:27:43,390 INFO END generate elapsed=1.4s
+2026-12-03 11:27:43,392 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 621.0, 'frames': 32}
+2026-12-03 11:27:45,511 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:27:45,511 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 621.0, 'stage': 'completion'}
+2026-12-03 11:27:45,578 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:45,579 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:27:45,579 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 621.0, 'stage': 'completion'}
+2026-12-03 11:27:47,384 INFO END generate elapsed=1.8s
+2026-12-03 11:27:47,386 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 626.0, 'frames': 32}
+2026-12-03 11:27:49,758 INFO END decode_frames elapsed=2.4s
+2026-12-03 11:27:49,758 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 626.0, 'stage': 'completion'}
+2026-12-03 11:27:49,837 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:27:49,838 INFO INPUT shapes={'input_ids': [1, 4064], 'attention_mask': [1, 4064], 'mm_token_type_ids': [1, 4064], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:27:49,838 INFO START generate {'video_id': 'GX010021', 'step_id': 9, 'timestamp': 626.0, 'stage': 'completion'}
+2026-12-03 11:27:51,065 INFO END generate elapsed=1.2s
+2026-12-03 11:27:51,068 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 635.612, 'frames': 6}
+2026-12-03 11:27:51,643 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:27:51,643 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 635.612, 'stage': 'completion'}
+2026-12-03 11:27:51,658 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:51,658 INFO INPUT shapes={'input_ids': [1, 839], 'attention_mask': [1, 839], 'mm_token_type_ids': [1, 839], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5514}}
+2026-12-03 11:27:51,658 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 635.612, 'stage': 'completion'}
+2026-12-03 11:27:54,976 INFO END generate elapsed=3.3s
+2026-12-03 11:27:54,978 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 640.612, 'frames': 11}
+2026-12-03 11:27:55,830 INFO END decode_frames elapsed=0.9s
+2026-12-03 11:27:55,830 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 640.612, 'stage': 'completion'}
+2026-12-03 11:27:55,851 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:55,851 INFO INPUT shapes={'input_ids': [1, 1459], 'attention_mask': [1, 1459], 'mm_token_type_ids': [1, 1459], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5514}}
+2026-12-03 11:27:55,851 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 640.612, 'stage': 'completion'}
+2026-12-03 11:27:57,217 INFO END generate elapsed=1.4s
+2026-12-03 11:27:57,219 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 645.612, 'frames': 16}
+2026-12-03 11:27:58,352 INFO END decode_frames elapsed=1.1s
+2026-12-03 11:27:58,353 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 645.612, 'stage': 'completion'}
+2026-12-03 11:27:58,389 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:27:58,390 INFO INPUT shapes={'input_ids': [1, 2079], 'attention_mask': [1, 2079], 'mm_token_type_ids': [1, 2079], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5514}}
+2026-12-03 11:27:58,390 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 645.612, 'stage': 'completion'}
+2026-12-03 11:27:59,171 INFO END generate elapsed=0.8s
+2026-12-03 11:27:59,172 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 650.612, 'frames': 21}
+2026-12-03 11:28:00,635 INFO END decode_frames elapsed=1.5s
+2026-12-03 11:28:00,636 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 650.612, 'stage': 'completion'}
+2026-12-03 11:28:00,684 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:00,684 INFO INPUT shapes={'input_ids': [1, 2699], 'attention_mask': [1, 2699], 'mm_token_type_ids': [1, 2699], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5514}}
+2026-12-03 11:28:00,684 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 650.612, 'stage': 'completion'}
+2026-12-03 11:28:01,523 INFO END generate elapsed=0.8s
+2026-12-03 11:28:01,524 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 655.612, 'frames': 26}
+2026-12-03 11:28:03,236 INFO END decode_frames elapsed=1.7s
+2026-12-03 11:28:03,237 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 655.612, 'stage': 'completion'}
+2026-12-03 11:28:03,304 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:03,305 INFO INPUT shapes={'input_ids': [1, 3319], 'attention_mask': [1, 3319], 'mm_token_type_ids': [1, 3319], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5514}}
+2026-12-03 11:28:03,305 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 655.612, 'stage': 'completion'}
+2026-12-03 11:28:04,197 INFO END generate elapsed=0.9s
+2026-12-03 11:28:04,198 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 660.612, 'frames': 31}
+2026-12-03 11:28:06,174 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:28:06,174 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 660.612, 'stage': 'completion'}
+2026-12-03 11:28:06,243 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:06,243 INFO INPUT shapes={'input_ids': [1, 3939], 'attention_mask': [1, 3939], 'mm_token_type_ids': [1, 3939], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5514}}
+2026-12-03 11:28:06,243 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 660.612, 'stage': 'completion'}
+2026-12-03 11:28:07,519 INFO END generate elapsed=1.3s
+2026-12-03 11:28:07,521 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 665.612, 'frames': 32}
+2026-12-03 11:28:09,599 INFO END decode_frames elapsed=2.1s
+2026-12-03 11:28:09,600 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 665.612, 'stage': 'completion'}
+2026-12-03 11:28:09,679 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:09,680 INFO INPUT shapes={'input_ids': [1, 4063], 'attention_mask': [1, 4063], 'mm_token_type_ids': [1, 4063], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:09,680 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 665.612, 'stage': 'completion'}
+2026-12-03 11:28:10,972 INFO END generate elapsed=1.3s
+2026-12-03 11:28:10,973 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 670.612, 'frames': 32}
+2026-12-03 11:28:13,004 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:28:13,005 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 670.612, 'stage': 'completion'}
+2026-12-03 11:28:13,093 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:13,093 INFO INPUT shapes={'input_ids': [1, 4063], 'attention_mask': [1, 4063], 'mm_token_type_ids': [1, 4063], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:13,093 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 670.612, 'stage': 'completion'}
+2026-12-03 11:28:14,383 INFO END generate elapsed=1.3s
+2026-12-03 11:28:14,385 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 675.612, 'frames': 32}
+2026-12-03 11:28:16,318 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:28:16,318 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 675.612, 'stage': 'completion'}
+2026-12-03 11:28:16,387 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:16,387 INFO INPUT shapes={'input_ids': [1, 4063], 'attention_mask': [1, 4063], 'mm_token_type_ids': [1, 4063], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:16,387 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 675.612, 'stage': 'completion'}
+2026-12-03 11:28:17,670 INFO END generate elapsed=1.3s
+2026-12-03 11:28:17,671 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 680.612, 'frames': 32}
+2026-12-03 11:28:19,656 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:28:19,657 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 680.612, 'stage': 'completion'}
+2026-12-03 11:28:19,728 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:19,728 INFO INPUT shapes={'input_ids': [1, 4063], 'attention_mask': [1, 4063], 'mm_token_type_ids': [1, 4063], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:19,728 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 680.612, 'stage': 'completion'}
+2026-12-03 11:28:20,702 INFO END generate elapsed=1.0s
+2026-12-03 11:28:20,703 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 685.612, 'frames': 32}
+2026-12-03 11:28:22,646 INFO END decode_frames elapsed=1.9s
+2026-12-03 11:28:22,647 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 685.612, 'stage': 'completion'}
+2026-12-03 11:28:22,714 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:22,714 INFO INPUT shapes={'input_ids': [1, 4063], 'attention_mask': [1, 4063], 'mm_token_type_ids': [1, 4063], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:22,715 INFO START generate {'video_id': 'GX010021', 'step_id': 10, 'timestamp': 685.612, 'stage': 'completion'}
+2026-12-03 11:28:23,737 INFO END generate elapsed=1.0s
+2026-12-03 11:28:23,739 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 691.478, 'frames': 6}
+2026-12-03 11:28:24,537 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:28:24,538 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 691.478, 'stage': 'completion'}
+2026-12-03 11:28:24,561 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:24,562 INFO INPUT shapes={'input_ids': [1, 839], 'attention_mask': [1, 839], 'mm_token_type_ids': [1, 839], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5514}}
+2026-12-03 11:28:24,562 INFO START generate {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 691.478, 'stage': 'completion'}
+2026-12-03 11:28:25,114 INFO END generate elapsed=0.6s
+2026-12-03 11:28:25,116 INFO START decode_frames {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 696.478, 'frames': 11}
+2026-12-03 11:28:26,119 INFO END decode_frames elapsed=1.0s
+2026-12-03 11:28:26,120 INFO START prepare_inputs {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 696.478, 'stage': 'completion'}
+2026-12-03 11:28:26,150 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:26,150 INFO INPUT shapes={'input_ids': [1, 1459], 'attention_mask': [1, 1459], 'mm_token_type_ids': [1, 1459], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5514}}
+2026-12-03 11:28:26,150 INFO START generate {'video_id': 'GX010021', 'step_id': 11, 'timestamp': 696.478, 'stage': 'completion'}
+2026-12-03 11:28:26,778 INFO END generate elapsed=0.6s
+2026-12-03 11:28:26,784 INFO START open_video {'video_id': 'GX010023'}
+2026-12-03 11:28:26,815 INFO END open_video elapsed=0.0s
+2026-12-03 11:28:26,815 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'frames': 6}
+2026-12-03 11:28:27,293 INFO END decode_frames elapsed=0.5s
+2026-12-03 11:28:27,294 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'stage': 'completion'}
+2026-12-03 11:28:27,309 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:27,310 INFO INPUT shapes={'input_ids': [1, 825], 'attention_mask': [1, 825], 'mm_token_type_ids': [1, 825], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5514}}
+2026-12-03 11:28:27,310 INFO START generate {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'stage': 'completion'}
+2026-12-03 11:28:27,883 INFO END generate elapsed=0.6s
+2026-12-03 11:28:27,884 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'frames': 6}
+2026-12-03 11:28:28,317 INFO END decode_frames elapsed=0.4s
+2026-12-03 11:28:28,318 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'stage': 'completion'}
+2026-12-03 11:28:28,333 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:28,334 INFO INPUT shapes={'input_ids': [1, 828], 'attention_mask': [1, 828], 'mm_token_type_ids': [1, 828], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4245, 'reserved_mib': 5514}}
+2026-12-03 11:28:28,334 INFO START generate {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'stage': 'completion'}
+2026-12-03 11:28:28,970 INFO END generate elapsed=0.6s
+2026-12-03 11:28:28,971 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'frames': 11}
+2026-12-03 11:28:29,618 INFO END decode_frames elapsed=0.6s
+2026-12-03 11:28:29,618 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'stage': 'completion'}
+2026-12-03 11:28:29,642 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:29,643 INFO INPUT shapes={'input_ids': [1, 1443], 'attention_mask': [1, 1443], 'mm_token_type_ids': [1, 1443], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5514}}
+2026-12-03 11:28:29,643 INFO START generate {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'stage': 'completion'}
+2026-12-03 11:28:30,389 INFO END generate elapsed=0.7s
+2026-12-03 11:28:30,391 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'frames': 6}
+2026-12-03 11:28:30,805 INFO END decode_frames elapsed=0.4s
+2026-12-03 11:28:30,805 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'stage': 'completion'}
+2026-12-03 11:28:30,823 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:30,824 INFO INPUT shapes={'input_ids': [1, 830], 'attention_mask': [1, 830], 'mm_token_type_ids': [1, 830], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 5514}}
+2026-12-03 11:28:30,824 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'stage': 'completion'}
+2026-12-03 11:28:32,248 INFO END generate elapsed=1.4s
+2026-12-03 11:28:32,251 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'frames': 11}
+2026-12-03 11:28:32,903 INFO END decode_frames elapsed=0.7s
+2026-12-03 11:28:32,903 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:32,932 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:32,932 INFO INPUT shapes={'input_ids': [1, 1445], 'attention_mask': [1, 1445], 'mm_token_type_ids': [1, 1445], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 5514}}
+2026-12-03 11:28:32,932 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:34,073 INFO END generate elapsed=1.1s
+2026-12-03 11:28:34,074 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'frames': 16}
+2026-12-03 11:28:34,984 INFO END decode_frames elapsed=0.9s
+2026-12-03 11:28:34,984 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:35,024 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:28:35,024 INFO INPUT shapes={'input_ids': [1, 2060], 'attention_mask': [1, 2060], 'mm_token_type_ids': [1, 2060], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 5514}}
+2026-12-03 11:28:35,024 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:37,146 INFO END generate elapsed=2.1s
+2026-12-03 11:28:37,148 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'frames': 21}
+2026-12-03 11:28:38,162 INFO END decode_frames elapsed=1.0s
+2026-12-03 11:28:38,162 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:38,213 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:38,213 INFO INPUT shapes={'input_ids': [1, 2675], 'attention_mask': [1, 2675], 'mm_token_type_ids': [1, 2675], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 5514}}
+2026-12-03 11:28:38,213 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:40,066 INFO END generate elapsed=1.9s
+2026-12-03 11:28:40,068 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'frames': 26}
+2026-12-03 11:28:41,273 INFO END decode_frames elapsed=1.2s
+2026-12-03 11:28:41,273 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:41,326 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:41,327 INFO INPUT shapes={'input_ids': [1, 3290], 'attention_mask': [1, 3290], 'mm_token_type_ids': [1, 3290], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 5514}}
+2026-12-03 11:28:41,327 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:43,400 INFO END generate elapsed=2.1s
+2026-12-03 11:28:43,402 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'frames': 31}
+2026-12-03 11:28:44,803 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:28:44,804 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:44,881 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:44,882 INFO INPUT shapes={'input_ids': [1, 3905], 'attention_mask': [1, 3905], 'mm_token_type_ids': [1, 3905], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5514}}
+2026-12-03 11:28:44,882 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:46,249 INFO END generate elapsed=1.4s
+2026-12-03 11:28:46,251 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 60.760000000000005, 'frames': 32}
+2026-12-03 11:28:47,662 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:28:47,662 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 60.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:47,732 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:47,732 INFO INPUT shapes={'input_ids': [1, 4028], 'attention_mask': [1, 4028], 'mm_token_type_ids': [1, 4028], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:47,732 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 60.760000000000005, 'stage': 'completion'}
+2026-12-03 11:28:49,100 INFO END generate elapsed=1.4s
+2026-12-03 11:28:49,102 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 65.76, 'frames': 32}
+2026-12-03 11:28:50,490 INFO END decode_frames elapsed=1.4s
+2026-12-03 11:28:50,491 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 65.76, 'stage': 'completion'}
+2026-12-03 11:28:50,572 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:28:50,572 INFO INPUT shapes={'input_ids': [1, 4028], 'attention_mask': [1, 4028], 'mm_token_type_ids': [1, 4028], 'pixel_values': [14336, 1536], 'image_grid_thw': [32, 3]} cuda_memory={0: {'allocated_mib': 4314, 'reserved_mib': 5514}}
+2026-12-03 11:28:50,573 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 65.76, 'stage': 'completion'}
+2026-12-03 11:28:50,884 ERROR FAIL generate elapsed=0.3s {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 65.76, 'stage': 'completion'}
+Traceback (most recent call last):
+  File "/home/taosha/ego-mv-bench-test/run_inference.py", line 54, in diagnostic_stage
+    yield
+  File "/home/taosha/ego-mv-bench-test/run_inference.py", line 462, in main
+    ids = model.generate(**inputs, generation_config=generation,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/generation/utils.py", line 3000, in generate
+    result = decoding_method(
+             ^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/generation/utils.py", line 3200, in _sample
+    outputs = self._prefill(
+              ^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/generation/utils.py", line 4312, in _prefill
+    return self(**model_inputs, return_dict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1850, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1643, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/utils/output_capturing.py", line 287, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1279, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/modeling_layers.py", line 111, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 876, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/integrations/accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 626, in forward
+    core_attn_out, last_recurrent_state = torch_chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/integrations/hub_kernels.py", line 1051, in wrapped
+    return implementation(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/taosha/miniconda3/envs/ego-mc-bench/lib/python3.11/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 411, in torch_chunk_gated_delta_rule
+    last_recurrent_state = last_recurrent_state * chunk_decay[:, :, i] + key[:, :, i].transpose(-1, -2) @ v_new
+    ^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+2026-12-03 11:32:12,848 INFO RUN pid=536066 model=../data/Qwen3.5-2B-captaincook-epoch4 device_map=cuda:0 CUDA_VISIBLE_DEVICES=2 max_new_tokens=256 thinking=default
+2026-12-03 11:32:12,849 INFO START import_model_dependencies {}
+2026-12-03 11:32:15,900 INFO END import_model_dependencies elapsed=3.1s
+2026-12-03 11:32:15,901 INFO START load_model {'path': '../data/Qwen3.5-2B-captaincook-epoch4'}
+2026-12-03 11:32:17,583 INFO END load_model elapsed=1.7s
+2026-12-03 11:32:17,583 INFO START load_processor {}
+2026-12-03 11:32:19,035 INFO END load_processor elapsed=1.5s
+2026-12-03 11:32:19,037 INFO START open_video {'video_id': 'GX010023'}
+2026-12-03 11:32:19,049 INFO END open_video elapsed=0.0s
+2026-12-03 11:32:19,049 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'frames': 6}
+2026-12-03 11:32:19,549 INFO END decode_frames elapsed=0.5s
+2026-12-03 11:32:19,549 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'stage': 'completion'}
+2026-12-03 11:32:19,626 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:32:19,626 INFO INPUT shapes={'input_ids': [1, 825], 'attention_mask': [1, 825], 'mm_token_type_ids': [1, 825], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4237, 'reserved_mib': 4242}}
+2026-12-03 11:32:19,626 INFO START generate {'video_id': 'GX010023', 'step_id': 0, 'timestamp': 13.24, 'stage': 'completion'}
+2026-12-03 11:32:20,854 INFO END generate elapsed=1.2s
+2026-12-03 11:32:20,856 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'frames': 6}
+2026-12-03 11:32:21,874 INFO END decode_frames elapsed=1.0s
+2026-12-03 11:32:21,874 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'stage': 'completion'}
+2026-12-03 11:32:21,896 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:32:21,897 INFO INPUT shapes={'input_ids': [1, 828], 'attention_mask': [1, 828], 'mm_token_type_ids': [1, 828], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4245, 'reserved_mib': 4434}}
+2026-12-03 11:32:21,897 INFO START generate {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 19.240000000000002, 'stage': 'completion'}
+2026-12-03 11:32:22,555 INFO END generate elapsed=0.7s
+2026-12-03 11:32:22,557 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'frames': 11}
+2026-12-03 11:32:23,442 INFO END decode_frames elapsed=0.9s
+2026-12-03 11:32:23,442 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'stage': 'completion'}
+2026-12-03 11:32:23,476 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:32:23,477 INFO INPUT shapes={'input_ids': [1, 1443], 'attention_mask': [1, 1443], 'mm_token_type_ids': [1, 1443], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 4478}}
+2026-12-03 11:32:23,477 INFO START generate {'video_id': 'GX010023', 'step_id': 1, 'timestamp': 24.240000000000002, 'stage': 'completion'}
+2026-12-03 11:32:24,245 INFO END generate elapsed=0.8s
+2026-12-03 11:32:24,246 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'frames': 6}
+2026-12-03 11:32:24,661 INFO END decode_frames elapsed=0.4s
+2026-12-03 11:32:24,662 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'stage': 'completion'}
+2026-12-03 11:32:24,686 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:32:24,687 INFO INPUT shapes={'input_ids': [1, 830], 'attention_mask': [1, 830], 'mm_token_type_ids': [1, 830], 'pixel_values': [2688, 1536], 'image_grid_thw': [6, 3]} cuda_memory={0: {'allocated_mib': 4246, 'reserved_mib': 4604}}
+2026-12-03 11:32:24,687 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 30.76, 'stage': 'completion'}
+2026-12-03 11:32:26,145 INFO END generate elapsed=1.5s
+2026-12-03 11:32:26,146 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'frames': 11}
+2026-12-03 11:32:26,971 INFO END decode_frames elapsed=0.8s
+2026-12-03 11:32:26,972 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:27,005 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:32:27,005 INFO INPUT shapes={'input_ids': [1, 1445], 'attention_mask': [1, 1445], 'mm_token_type_ids': [1, 1445], 'pixel_values': [4928, 1536], 'image_grid_thw': [11, 3]} cuda_memory={0: {'allocated_mib': 4259, 'reserved_mib': 4604}}
+2026-12-03 11:32:27,005 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 35.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:28,183 INFO END generate elapsed=1.2s
+2026-12-03 11:32:28,183 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'frames': 16}
+2026-12-03 11:32:29,374 INFO END decode_frames elapsed=1.2s
+2026-12-03 11:32:29,374 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:29,414 INFO END prepare_inputs elapsed=0.0s
+2026-12-03 11:32:29,414 INFO INPUT shapes={'input_ids': [1, 2060], 'attention_mask': [1, 2060], 'mm_token_type_ids': [1, 2060], 'pixel_values': [7168, 1536], 'image_grid_thw': [16, 3]} cuda_memory={0: {'allocated_mib': 4272, 'reserved_mib': 4604}}
+2026-12-03 11:32:29,415 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 40.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:31,590 INFO END generate elapsed=2.2s
+2026-12-03 11:32:31,591 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'frames': 21}
+2026-12-03 11:32:33,230 INFO END decode_frames elapsed=1.6s
+2026-12-03 11:32:33,230 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:33,286 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:32:33,286 INFO INPUT shapes={'input_ids': [1, 2675], 'attention_mask': [1, 2675], 'mm_token_type_ids': [1, 2675], 'pixel_values': [9408, 1536], 'image_grid_thw': [21, 3]} cuda_memory={0: {'allocated_mib': 4285, 'reserved_mib': 4716}}
+2026-12-03 11:32:33,286 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 45.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:35,240 INFO END generate elapsed=2.0s
+2026-12-03 11:32:35,243 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'frames': 26}
+2026-12-03 11:32:37,234 INFO END decode_frames elapsed=2.0s
+2026-12-03 11:32:37,234 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:37,306 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:32:37,306 INFO INPUT shapes={'input_ids': [1, 3290], 'attention_mask': [1, 3290], 'mm_token_type_ids': [1, 3290], 'pixel_values': [11648, 1536], 'image_grid_thw': [26, 3]} cuda_memory={0: {'allocated_mib': 4298, 'reserved_mib': 4864}}
+2026-12-03 11:32:37,307 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 50.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:39,424 INFO END generate elapsed=2.1s
+2026-12-03 11:32:39,426 INFO START decode_frames {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'frames': 31}
+2026-12-03 11:32:41,813 INFO END decode_frames elapsed=2.4s
+2026-12-03 11:32:41,814 INFO START prepare_inputs {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'stage': 'completion'}
+2026-12-03 11:32:41,889 INFO END prepare_inputs elapsed=0.1s
+2026-12-03 11:32:41,890 INFO INPUT shapes={'input_ids': [1, 3905], 'attention_mask': [1, 3905], 'mm_token_type_ids': [1, 3905], 'pixel_values': [13888, 1536], 'image_grid_thw': [31, 3]} cuda_memory={0: {'allocated_mib': 4311, 'reserved_mib': 5046}}
+2026-12-03 11:32:41,890 INFO START generate {'video_id': 'GX010023', 'step_id': 2, 'timestamp': 55.760000000000005, 'stage': 'completion'}

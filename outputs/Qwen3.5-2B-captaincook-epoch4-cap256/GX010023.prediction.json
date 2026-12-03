@@ -1,0 +1,13 @@
+{
+  "video_id": "GX010023",
+  "pred_texts": [
+    "Instruct: Get a bowl.",
+    "Instruct: Next get two eggs.",
+    "Instruct: Crack the eggs into the bowl."
+  ],
+  "pred_timestamps": [
+    8.24,
+    14.24,
+    25.76
+  ]
+}

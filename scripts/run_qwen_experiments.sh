@@ -130,3 +130,17 @@ CUDA_VISIBLE_DEVICES=2 python run_proassist.py \
   --model-path ../models/ProAssist-Model-L4096-I5   --base-model-path ../models/Llama-3.1-8B-Instruct \
   --vision-model-path ../models/siglip-so400m-patch14-384 \
   --protocol per_recipe_step   --output-dir outputs/proassist-i5   --limit 0 --paper
+
+CUDA_VISIBLE_DEVICES=2 python -u run_inference.py \
+  --data-root ../datasets/ego-mc-bench \
+  --model-path ../data/Qwen3.5-2B-captaincook-epoch4 \
+  --limit 0 \
+  --interval 5 \
+  --sample-fps 1 \
+  --max-side 448 \
+  --max-frames 32 \
+  --max-new-tokens 256 \
+  --mistake-prompt detailed \
+  --feedback-dedup-rule paper \
+  --thinking default \
+  --output-dir outputs/Qwen3.5-2B-captaincook-epoch4-cap256
