@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 
-CUDA_VISIBLE_DEVICES=1 python run_inference.py \
+CUDA_VISIBLE_DEVICES=2 python run_inference.py \
   --data-root ../datasets/ego-mc-bench \
-  --model-path ../datasets/Hf_model/Qwen3-VL-30B-Instruct \
+  --model-path ../data/Qwen3.5-2B-captaincook-epoch4 \
   --limit 0 \
   --interval 5 \
   --sample-fps 1 \
@@ -10,9 +10,9 @@ CUDA_VISIBLE_DEVICES=1 python run_inference.py \
   --max-frames 32 \
   --max-new-tokens 0 \
   --mistake-prompt detailed \
-  --feedback-dedup-rule explicit \
+  --feedback-dedup-rule paper \
   --thinking default \
-  --output-dir outputs/qwen3-vl-30b-per-step-dedup-manual &&
+  --output-dir outputs/Qwen3.5-2B-captaincook-epoch4 &&
 
 
 CUDA_VISIBLE_DEVICES=2 python run_inference.py \
