@@ -73,6 +73,21 @@ class InferenceTests(unittest.TestCase):
         self.assertEqual(check_response('YES\nThe oven is set.', 'completed')['reason'],
                          'The oven is set.')
 
+    def test_response_decisions_are_case_insensitive(self):
+        for field in ('completed', 'mistake'):
+            for decision in ('NO', 'No', 'no', 'nO'):
+                with self.subTest(field=field, decision=decision):
+                    self.assertFalse(check_response(decision + '. Still working.', field)[field])
+                    self.assertFalse(check_response(decision, field)[field])
+            for decision in ('YES', 'Yes', 'yes', 'yEs'):
+                with self.subTest(field=field, decision=decision):
+                    parsed = check_response(decision + '. Keep This Text.', field)
+                    self.assertTrue(parsed[field])
+                    self.assertEqual(parsed['reason' if field == 'completed' else 'feedback'],
+                                     'Keep This Text.')
+                    with self.assertRaises(ValueError):
+                        check_response(decision, field)
+
     def test_malformed_response_is_not_negative(self):
         for field in ('completed', 'mistake'):
             for raw in ('YES', 'YES.', 'Yesterday it was done', 'Not yet',

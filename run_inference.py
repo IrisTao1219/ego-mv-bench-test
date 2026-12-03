@@ -135,13 +135,13 @@ def recipe_steps(sample):
 
 
 def check_response(raw, field):
-    """Parse Appendix D YES/NO responses; never infer NO from malformed output."""
+    """Parse case-insensitive YES/NO; never infer NO from malformed output."""
     if field not in ('completed', 'mistake'):
         raise ValueError(f'Unknown decision field: {field}')
-    match = re.match(r'^(YES|NO)\b[.\s:!,-]*(.*)$', raw.strip(), re.DOTALL)
+    match = re.match(r'^(YES|NO)\b[.\s:!,-]*(.*)$', raw.strip(), re.DOTALL | re.IGNORECASE)
     if not match:
         raise ValueError('Response must begin with YES or NO')
-    positive = match.group(1) == 'YES'
+    positive = match.group(1).upper() == 'YES'
     explanation = match.group(2).strip()
     if positive and not explanation:
         raise ValueError('YES requires a completion explanation or corrective feedback')
@@ -482,8 +482,8 @@ def main():
                                 'generated_tokens': generated_tokens, 'hit_token_limit': hit_token_limit,
                                 'latency_seconds': time.monotonic()-began})+'\n')
                             log.flush()
-                            # On malformed completion, do not silently treat it as false.
-                            if stage == 'completion' and not a.dry_run and (parsed is None or parsed[field]):
+                            # Only confirmed completion skips mistake detection; parse errors stay unknown.
+                            if stage == 'completion' and parsed is not None and parsed[field]:
                                 break
                         if event:
                             result['pred_texts'].append(event)

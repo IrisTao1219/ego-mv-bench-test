@@ -180,11 +180,23 @@ class FullRecipeTests(unittest.TestCase):
         self.assertNotIn('Add more salt.', json.dumps(next_step))
 
     def test_stalled_and_malformed_completion_never_force_advance(self):
-        result, logs, _ = self.run_recipe(['invalid', 'NO', 'NO', 'NO', 'NO', 'NO', 'NO'], interval=5)
+        result, logs, _ = self.run_recipe(['invalid', 'NO', 'NO', 'NO', 'NO', 'NO', 'NO', 'NO'], interval=5)
         self.assertEqual(result['pred_texts'], ['Instruct: FIRST'])
         self.assertTrue(all(row['step_id'] == 0 for row in logs))
-        self.assertEqual([row['stage'] for row in logs[:2]], ['completion', 'completion'])
+        self.assertEqual([row['stage'] for row in logs[:2]], ['completion', 'mistake'])
         self.assertIsNotNone(logs[0]['parse_error'])
+
+    def test_malformed_completion_still_detects_mistakes(self):
+        for per_step in (False, True):
+            with self.subTest(per_step=per_step):
+                result, logs, _ = self.run_recipe(
+                    ['invalid', 'YES Add salt.'], times=[0, 0.1, 10],
+                    interval=5, frame_count=10, per_step=per_step)
+                self.assertEqual([row['stage'] for row in logs], ['completion', 'mistake'])
+                self.assertIsNone(logs[0]['parsed'])
+                self.assertIsNotNone(logs[0]['parse_error'])
+                self.assertIn('Feedback: Add salt.', result['pred_texts'])
+                self.assertFalse(any(text.startswith('Success:') for text in result['pred_texts']))
 
     def test_instruction_extraction_does_not_require_timestamps(self):
         self.assertEqual(instruction_texts({'texts': ['A', 'secret', 'B'],
