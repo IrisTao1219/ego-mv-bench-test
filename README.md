@@ -185,11 +185,11 @@ python evaluate_official.py --data-root ../datasets/ego-mc-bench \
 - `predictions.json`：所有已完成视频的预测，字段为 `video_id`、`pred_texts`、`pred_timestamps`。
 - `<video_id>.prediction.json`：推理过程中保存的单视频结果，中断时可检查。
 - `<video_id>.jsonl`：每次调用的实际帧时间、提示词、原始回复、两个判断阶段、解析错误与推理耗时。
-- `<video_id>.model_inputs.jsonl`：逐次记录模型输入消息（保持文本、图片顺序），含视频 ID、步骤、视频时间和判断阶段。图片路径相对于输出目录；空跑时也保存准备好的输入。
-- `model_input_frames/<video_id>/*.png`：实际输入的缩放后帧，采用无损 PNG，同一帧复用。
+- `<video_id>.model_inputs.jsonl`：逐次记录模型输入消息（保持文本、图片顺序），含视频 ID、步骤、视频时间和判断阶段。默认仅记录原视频绝对路径、帧号、时间戳、缩放参数和实际尺寸，不写入图片。开启 `--save-input-frames` 时额外记录相对于输出目录的 PNG 路径；空跑也遵循此开关。
+- `model_input_frames/<video_id>/max_side_<尺寸>/*.png`：仅在添加 `--save-input-frames` 时保存实际输入的缩放后帧，采用无损 PNG；同一帧复用，`--overwrite` 和 `--continue` 也不会重复写入已有帧。此开关适用于两个 Qwen 入口，默认关闭。
 - `config.json`：运行参数与实验配置。
 
-默认要求 `--output-dir` 不存在。添加 `--overwrite` 可复用已有目录并覆盖本次生成的配置、预测、日志和输入帧；不会清空目录，未涉及的视频文件会保留。示例：`python run_inference.py --data-root /path/to/data --output-dir outputs/run1 --overwrite`。可用 `--video-ids GX010021 GX010023` 选择视频（数量仍受 `--limit` 控制，选择多个时设 `--limit 0`）。dry-run 仅用于读取验证，不用于正式计分。
+默认要求 `--output-dir` 不存在。添加 `--overwrite` 可复用已有目录并覆盖本次生成的配置、预测和日志；不会清空目录，未涉及的视频文件会保留。示例：`python run_inference.py --data-root /path/to/data --output-dir outputs/run1 --overwrite`。可用 `--video-ids GX010021 GX010023` 选择视频（数量仍受 `--limit` 控制，选择多个时设 `--limit 0`）。dry-run 仅用于读取验证，不用于正式计分。
 
 ## 代码逻辑测试
 
@@ -266,7 +266,7 @@ CUDA_VISIBLE_DEVICES=1 python evaluate_official.py \
   --require-full-coverage
 ```
 
-输出格式与原实验一致：`config.json` 标记 `protocol=full_recipe` 和本地协议选择，`*.jsonl` 保存原始响应与当前 `step_id`，`*.model_inputs.jsonl` 和 `model_input_frames/` 保存模型输入，`predictions.json` 可交给现有官方评测入口。`--dry-run` 的空预测不可用于评测；`--max-seconds` 截断仅用于排错。输出目录默认必须不存在。中断后可在原命令添加 `--continue --limit 0`，覆盖重跑最后开始的视频并继续，同时保留此前视频的汇总预测；模型和采样参数应与原实验一致。
+输出格式与原实验一致：`config.json` 标记 `protocol=full_recipe` 和本地协议选择，`*.jsonl` 保存原始响应与当前 `step_id`，`*.model_inputs.jsonl` 保存输入元数据，添加 `--save-input-frames` 后还会将输入图片保存到 `model_input_frames/`，`predictions.json` 可交给现有官方评测入口。`--dry-run` 的空预测不可用于评测；`--max-seconds` 截断仅用于排错。输出目录默认必须不存在。中断后可在原命令添加 `--continue --limit 0`，覆盖重跑最后开始的视频并继续，同时保留此前视频的汇总预测；模型和采样参数应与原实验一致。
 
 验证：`python -m unittest tests.test_full_recipe tests.test_inference tests.test_evaluate_official`。新增测试用模拟视频和模型运行完整控制循环，检查模型驱动切换、连续时钟与上下文、标注时间戳不影响结果、滞留与格式错误行为，以及官方输出格式兼容性；不代表已运行真实 GPU 推理或复现论文数值。
 

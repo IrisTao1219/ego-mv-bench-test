@@ -285,6 +285,9 @@ def add_visual_arguments(p, include_frame_limit=True):
     p.add_argument('--sample-fps', type=float, default=1)
     if include_frame_limit:
         p.add_argument('--max-frames', type=int, default=32, help='0 = complete observed step prefix; positive = uniform frame cap')
+    if include_frame_limit:
+        p.add_argument('--save-input-frames', action='store_true',
+                       help='Save input PNGs for inspection; reuse cached frames (default: metadata only)')
     p.add_argument('--max-side', type=int, default=448, help='Maximum image side; preserve aspect ratio without upscaling')
     p.add_argument('--max-new-tokens', type=int, default=0, help='0 = EOS-only generation; positive = token cap')
 
@@ -295,6 +298,21 @@ def resize_frame(rgb, max_side):
     image = Image.fromarray(rgb)
     image.thumbnail((max_side, max_side))
     return image
+
+
+def logged_frame(image, *, output_dir, video_path, video_id, index, fps, max_side, save_frames):
+    """Describe a decoded input frame, optionally retaining its PNG for inspection."""
+    entry = {'type': 'image', 'video': str(video_path.resolve()),
+             'frame_index': index, 'timestamp_seconds': index / fps,
+             'max_side': max_side, 'resize_policy': 'aspect_ratio_thumbnail_no_upscale',
+             'width': image.width, 'height': image.height}
+    if save_frames:
+        frame_path = output_dir / 'model_input_frames' / video_id / f'max_side_{max_side}' / f'{index:09d}.png'
+        frame_path.parent.mkdir(parents=True, exist_ok=True)
+        if not frame_path.exists():
+            image.save(frame_path)
+        entry['image'] = str(frame_path.relative_to(output_dir))
+    return entry
 
 
 def configure_generation(generation, token_limit):
@@ -395,8 +413,6 @@ def main():
             cutoff = min(duration, a.max_seconds) if a.max_seconds else duration
             steps = recipe_steps(sample)
             result = {'video_id': video_id, 'pred_texts': [], 'pred_timestamps': []}
-            frame_dir = a.output_dir / 'model_input_frames' / video_id
-            frame_dir.mkdir(parents=True, exist_ok=True)
             with ((a.output_dir / f'{video_id}.jsonl').open('w') as log,
                   (a.output_dir / f'{video_id}.model_inputs.jsonl').open('w') as input_log):
                 for step_id, step in enumerate(steps):
@@ -422,13 +438,12 @@ def main():
                                 if not ok:
                                     raise RuntimeError(f'Cannot decode {video_id}, frame {index}')
                                 image = resize_frame(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB), a.max_side)
-                                frame_path = frame_dir / f'{index:09d}.png'
-                                if a.overwrite or a.continue_run or not frame_path.exists():
-                                    image.save(frame_path)
                                 logged_content += [
                                     {'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
-                                    {'type': 'image', 'image': str(frame_path.relative_to(a.output_dir)),
-                                     'width': image.width, 'height': image.height}]
+                                    logged_frame(image, output_dir=a.output_dir,
+                                                 video_path=a.data_root / 'videos' / f'{video_id}.MP4',
+                                                 video_id=video_id, index=index, fps=fps,
+                                                 max_side=a.max_side, save_frames=a.save_input_frames)]
                                 timestamps.append(index / fps)
                                 content += [{'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
                                             {'type': 'image', 'image': image}]

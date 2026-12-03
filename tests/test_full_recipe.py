@@ -88,6 +88,17 @@ class FullRecipeTests(unittest.TestCase):
                 result = result[1:]
             logs = [json.loads(line) for line in (root/'out/v.jsonl').read_text().splitlines()]
             inputs = (root/'out/v.model_inputs.jsonl').read_text()
+            self.assertFalse((root / 'out/model_input_frames').exists())
+            for row in map(json.loads, inputs.splitlines()):
+                for message in row['messages']:
+                    if not isinstance(message['content'], list):
+                        continue
+                    for item in message['content']:
+                        if item['type'] == 'image':
+                            self.assertNotIn('image', item)
+                            self.assertEqual(item['video'], str((root / 'videos/v.MP4').resolve()))
+                            self.assertIn('frame_index', item)
+                            self.assertIn('max_side', item)
             config = json.loads((root/'out/config.json').read_text())
             enabled = True if assistant_feedback is None else assistant_feedback
             self.assertEqual(config['assistant_feedback'], enabled)

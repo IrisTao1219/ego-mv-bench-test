@@ -3,7 +3,7 @@
 Local implementation of the paper's full-recipe setting; no annotation timestamps
 control the video clock or instruction transitions. Existing per-step entry unchanged.
 """
-from run_inference import add_visual_arguments, add_data_arguments, resize_frame
+from run_inference import add_visual_arguments, add_data_arguments, resize_frame, logged_frame
 import argparse
 import copy
 import json
@@ -127,8 +127,6 @@ def main():
             if not a.dry_run:
                 result['pred_texts'].append('Instruct: ' + state.instruction)
                 result['pred_timestamps'].append(0.0)
-            frame_dir = a.output_dir / 'model_input_frames' / video_id
-            frame_dir.mkdir(parents=True, exist_ok=True)
             with ((a.output_dir / f'{video_id}.jsonl').open('w') as log,
                   (a.output_dir / f'{video_id}.model_inputs.jsonl').open('w') as input_log):
                 recent = []
@@ -146,13 +144,12 @@ def main():
                         if not ok:
                             raise RuntimeError(f'Cannot decode {video_id}, frame {index}')
                         image = resize_frame(cv2.cvtColor(frame, cv2.COLOR_BGR2RGB), a.max_side)
-                        frame_path = frame_dir / f'{index:09d}.png'
-                        if a.overwrite or a.continue_run or not frame_path.exists():
-                            image.save(frame_path)
                         logged_content += [
                             {'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
-                            {'type': 'image', 'image': str(frame_path.relative_to(a.output_dir)),
-                             'width': image.width, 'height': image.height}]
+                            logged_frame(image, output_dir=a.output_dir,
+                                         video_path=a.data_root / 'videos' / f'{video_id}.MP4',
+                                         video_id=video_id, index=index, fps=fps,
+                                         max_side=a.max_side, save_frames=a.save_input_frames)]
                         timestamps.append(index / fps)
                         content += [{'type': 'text', 'text': f'Frame {index/fps:.3f}s'},
                                     {'type': 'image', 'image': image}]
